@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academic Calendar 2026–2027 | Air University</title>
+    <meta name="description" content="Air University academic calendar 2026–2027: Fall, Spring and Summer semesters, exams, registration, holidays and key dates.">
+    <meta name="theme-color" content="#201e6e">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style/calendar.css">
+</head>
+
+<body>
+    <header class="cal-head">
+        <a class="cal-brand" href="index.html" aria-label="Air University home">
+            <img src="images/logo-golden.png" alt="" width="300" height="246">
+            <span>
+                <strong>Academic Calendar 2026–2027</strong>
+                <small>Air University · Examination Department</small>
+            </span>
+        </a>
+
+        <div class="cal-seg" role="group" aria-label="Show semester">
+            <button type="button" class="gl is-on" data-sem="all" aria-pressed="true">All semesters</button>
+            <button type="button" class="gl" data-sem="fall" aria-pressed="false"><i class="sw s-fall"></i>Fall 2026</button>
+            <button type="button" class="gl" data-sem="spring" aria-pressed="false"><i class="sw s-spring"></i>Spring 2027</button>
+            <button type="button" class="gl" data-sem="summer" aria-pressed="false"><i class="sw s-summer"></i>Summer 2027</button>
+        </div>
+
+        <div class="cal-acts">
+            <a class="gl gl-ico" href="index.html" title="Back to home" aria-label="Back to home"><i class="fas fa-house"></i></a>
+            <button type="button" class="gl gl-ico" id="legendBtn" title="Show or hide the legend" aria-label="Show or hide the legend" aria-expanded="true"><i class="fas fa-list-ul"></i></button>
+            <a class="gl gl-ico" href="images/academic-calendar-2026-27.png" download="Air-University-Academic-Calendar-2026-27.png" title="Download the printed calendar (image)" aria-label="Download the calendar image"><i class="fas fa-download"></i></a>
+            <button type="button" class="gl gl-ico" id="printBtn" title="Print" aria-label="Print"><i class="fas fa-print"></i></button>
+            <button type="button" class="gl gl-ico" id="fsBtn" title="Full screen" aria-label="Full screen"><i class="fas fa-expand"></i></button>
+        </div>
+    </header>
+
+    <div class="cal-body">
+        <main class="cal-main" id="main">
+            <div class="cal-grid" id="calGrid" aria-label="Academic calendar 2026–2027, one row per month">
+                <noscript><img src="images/academic-calendar-2026-27.png" alt="Academic calendar 2026–2027" style="grid-column:1/-1;width:100%"></noscript>
+            </div>
+        </main>
+
+        <aside class="cal-legend" id="legend" aria-label="Legend">
+            <p class="lg-tip"><i class="fas fa-hand-pointer"></i>Select an item to highlight it on the calendar.</p>
+            <button type="button" class="lg-clear" id="lgClear" hidden><i class="fas fa-xmark"></i>Clear highlight</button>
+
+            <section>
+                <h2>Key dates</h2>
+                <ul>
+                    <li><button type="button" class="lg-i" data-f="m1"><i class="hx"><em>1</em></i>Semester start</button></li>
+                    <li><button type="button" class="lg-i" data-f="m2"><i class="hx"><em>2</em></i>Last day of classes</button></li>
+                    <li><button type="button" class="lg-i" data-f="m3"><i class="hx"><em>3</em></i>FYP &amp; semester consolidation</button></li>
+                    <li><button type="button" class="lg-i" data-f="m4"><i class="hx"><em>4</em></i>ESE result posting</button></li>
+                    <li><button type="button" class="lg-i" data-f="m5"><i class="hx"><em>5</em></i>UFC &amp; semester close</button></li>
+                    <li><button type="button" class="lg-i" data-f="m6"><i class="hx"><em>6</em></i>Migration application open</button></li>
+                    <li><button type="button" class="lg-i" data-f="m7"><i class="hx"><em>7</em></i>Transfer application open</button></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Weekend programs</h2>
+                <ul>
+                    <li><button type="button" class="lg-i" data-f="wr"><i class="dot wr"></i>Regular classes</button></li>
+                    <li><button type="button" class="lg-i" data-f="wo"><i class="dot wo"></i>Online classes</button></li>
+                    <li><button type="button" class="lg-i" data-f="we"><i class="dot we"></i>Mid- / end-semester exams</button></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Colour codes</h2>
+                <ul>
+                    <li><button type="button" class="lg-i" data-f="exam"><i class="chip b-exam"></i>Mid- / end-semester exams</button></li>
+                    <li><button type="button" class="lg-i" data-f="mbbs"><i class="chip b-mbbs"></i>MBBS examinations</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><i class="chip c-hol"></i>Holidays</button></li>
+                    <li><button type="button" class="lg-i" data-f="onl"><i class="chip c-onl"></i>Online classes, regular programs</button></li>
+                    <li><button type="button" class="lg-i" data-f="res"><i class="chip c-res"></i>Result posting / UFC</button></li>
+                    <li><button type="button" class="lg-i" data-f="con"><i class="chip c-con"></i>Consolidation days</button></li>
+                    <li><button type="button" class="lg-i" data-f="reg"><i class="chip b-reg"></i>Course registration</button></li>
+                    <li><button type="button" class="lg-i" data-f="air"><i class="chip b-air"></i>Air Nexus / Air Tech</button></li>
+                    <li><button type="button" class="lg-i" data-f="sem"><i class="chip b-sem"></i>Seerat / Quranic seminars</button></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Gazetted holidays</h2>
+                <ul class="lg-hol">
+                    <li><button type="button" class="lg-i" data-f="hol"><b>9 Nov</b>Iqbal Day</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>25 Dec</b>Quaid Day</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>5 Feb</b>Kashmir Day</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>10 Mar</b>Eid ul Fitr</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>23 Mar</b>Pakistan Day</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>1 May</b>Labour Day</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>16 May</b>Eid ul Azha</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>28 May</b>Youm-e-Takbeer</button></li>
+                    <li><button type="button" class="lg-i" data-f="hol"><b>14, 15 Aug</b>Ashura</button></li>
+                </ul>
+            </section>
+
+            <footer class="lg-foot">
+                <strong>Air University</strong>
+                PAF Complex, Sector E-9, Islamabad<br>
+                UAN 051-111-247-864 (051-111-AIR-UNI)<br>
+                Fax 051-9260158<br>
+                <a href="mailto:examdept@au.edu.pk">examdept@au.edu.pk</a>
+            </footer>
+        </aside>
+    </div>
+
+    <div class="cal-tip" id="tip" role="tooltip" hidden></div>
+    <script src="js/calendar.js"></script>
+</body>
+
+</html>

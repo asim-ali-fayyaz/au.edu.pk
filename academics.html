@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Academics Department | Air University</title>
+    <meta name="description" content="The Academics Department is Air University's academic hub: operations, academic programmes and academic policies.">
+    <meta name="theme-color" content="#201e6e">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Shared site styles (navbar, footer, buttons) + this page -->
+    <link rel="stylesheet" href="style/main.css">
+    <link rel="stylesheet" href="style/academics.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ===== NAVBAR (same as the home page) ===== -->
+    <header class="navbar navbar-expand-lg navbar-dark navbar-au sticky-top py-3">
+        <div class="container">
+            <a href="index.html#top" class="navbar-brand" aria-label="Air University home">
+                <img src="images/logo.png" class="brand-logo" alt="Air University" width="300" height="246">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse justify-content-end" id="navbarNav" aria-label="Primary">
+                <ul class="navbar-nav align-items-lg-center gap-lg-2 gap-xl-4">
+
+                    <!-- ===== MEGA: ACADEMICS ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="index.html#faculties" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Academics</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">Academics</span>
+                                        <h3 class="mega-title">Faculties &amp; Programmes</h3>
+                                        <p class="mega-text">Quality education, innovative research and professional
+                                            development across multiple disciplines.</p>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Faculties</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/Engineering/faculty_engineering_about.aspx"><span class="mega-ico"><i class="fas fa-gears"></i></span><span class="mega-txt">Faculty of Engineering</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/SocialSciences/academics_faculty_social_sciences.aspx"><span class="mega-ico"><i class="fas fa-people-group"></i></span><span class="mega-txt">Faculty of Social Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/Basic_Applied_Sciences/faclty_applied_about.aspx"><span class="mega-ico"><i class="fas fa-flask"></i></span><span class="mega-txt">Basic and Applied Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://fazaiamedical.edu.pk/"><span class="mega-ico"><i class="fas fa-heart-pulse"></i></span><span class="mega-txt">Faculty of Health Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/IAA/iaa.aspx"><span class="mega-ico"><i class="fas fa-plane"></i></span><span class="mega-txt">Institute of Avionics and Aeronautics</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/DASSS/Departments/AerospaceSciences/dept_aerospace_about.aspx"><span class="mega-ico"><i class="fas fa-rocket"></i></span><span class="mega-txt">Aerospace and Strategic Studies</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/NCSA/NCSA_DEAN_Message.aspx"><span class="mega-ico"><i class="fas fa-shield-halved"></i></span><span class="mega-txt">National Cyber Security Academy</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/FCAI/FCAI_dean_msg.aspx"><span class="mega-ico"><i class="fas fa-microchip"></i></span><span class="mega-txt">Computing and Artificial Intelligence</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/AUSOM/Department/AUSOM/ausom_about.aspx"><span class="mega-ico"><i class="fas fa-briefcase"></i></span><span class="mega-txt">Air University School of Management</span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <p class="mega-label">Programmes</p>
+                                        <div class="mega-links">
+                                            <a class="mega-link mega-stat" href="index.html#programs"><span class="mega-ico"><i class="fas fa-graduation-cap"></i></span><span class="mega-txt">Undergraduate<small>10,500 enrolled</small></span></a>
+                                            <a class="mega-link mega-stat" href="index.html#programs"><span class="mega-ico"><i class="fas fa-book-open"></i></span><span class="mega-txt">Master’s<small>1,219 enrolled</small></span></a>
+                                            <a class="mega-link mega-stat" href="index.html#programs"><span class="mega-ico"><i class="fas fa-user-graduate"></i></span><span class="mega-txt">PhD<small>285 enrolled</small></span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- ===== MEGA: CAMPUS LIFE ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="index.html#campus-map" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Campus Life</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">Campus Life</span>
+                                        <h3 class="mega-title">Life at Air University</h3>
+                                        <p class="mega-text">Discover each campus and the sporting spirit that
+                                            brings our students together.</p>
+                                        <a href="index.html#campus-map" class="btn btn-au-gold">All Campuses <i
+                                                class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-5">
+                                        <p class="mega-label">Campuses</p>
+                                        <div class="mega-links">
+                                            <a class="mega-link" href="index.html#campus-map"><span class="mega-ico"><i class="fas fa-location-dot"></i></span><span class="mega-txt">Islamabad<small>Main Campus</small></span></a>
+                                            <a class="mega-link" href="index.html#campus-map"><span class="mega-ico"><i class="fas fa-location-dot"></i></span><span class="mega-txt">Lahore<small>City Campus</small></span></a>
+                                            <a class="mega-link" href="index.html#campus-map"><span class="mega-ico"><i class="fas fa-location-dot"></i></span><span class="mega-txt">Kamra<small>Aerospace Campus</small></span></a>
+                                            <a class="mega-link" href="index.html#campus-map"><span class="mega-ico"><i class="fas fa-location-dot"></i></span><span class="mega-txt">Multan<small>South Campus</small></span></a>
+                                            <a class="mega-link" href="index.html#campus-map"><span class="mega-ico"><i class="fas fa-location-dot"></i></span><span class="mega-txt">Peshawar<small>Regional Campus</small></span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-4 d-none d-lg-block">
+                                        <a href="index.html#athletics" class="mega-feature">
+                                            <img src="https://images.unsplash.com/photo-1506277826-0c67dfa382c6?auto=format&fit=crop&w=800&q=70"
+                                                alt="" loading="lazy" onerror="this.style.display='none'">
+                                            <span class="mega-feature-body">
+                                                <span class="mega-feature-tag">Athletics</span>
+                                                <strong>Excellence Beyond Academics</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- ===== MEGA: MANAGEMENT ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="index.html#management" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Management</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">Management</span>
+                                        <h3 class="mega-title">Offices &amp; Administration</h3>
+                                        <p class="mega-text">The offices that support students, faculty and research
+                                            across Air University.</p>
+                                        <a href="index.html#management" class="btn btn-au-gold">All Offices <i
+                                                class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Offices</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-graduation-cap"></i></span><span class="mega-txt">Graduate Studies</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-chart-line"></i></span><span class="mega-txt">Planning and Development</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-handshake"></i></span><span class="mega-txt">Placement Office</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-file-pen"></i></span><span class="mega-txt">Examination</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-coins"></i></span><span class="mega-txt">Finance</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-landmark"></i></span><span class="mega-txt">AU CGSS</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-award"></i></span><span class="mega-txt">QEC</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-lightbulb"></i></span><span class="mega-txt">ORIC</span></a>
+                                            <a class="mega-link" href="index.html#management"><span class="mega-ico"><i class="fas fa-chalkboard-user"></i></span><span class="mega-txt">CPD</span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <a href="index.html#management" class="mega-feature">
+                                            <img src="https://images.unsplash.com/photo-1714974528737-3e6c7e4d11af?auto=format&fit=crop&w=800&q=70"
+                                                alt="" loading="lazy" onerror="this.style.display='none'">
+                                            <span class="mega-feature-body">
+                                                <span class="mega-feature-tag">Management</span>
+                                                <strong>Supporting Every Student</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="index.html#research">Research</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#news">News</a></li>
+
+                    <!-- ===== MEGA: ABOUT ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="index.html#welcome" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">About</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">About us</span>
+                                        <p class="mega-text">Innovative research, transformative education and
+                                            sustainable development.</p>
+                                        <a href="index.html#welcome" class="btn btn-au-gold">Learn More <i
+                                                class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Discover</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" href="index.html#welcome"><span class="mega-ico"><i class="fas fa-building-columns"></i></span><span class="mega-txt">Overview<small>Welcome to Air University</small></span></a>
+                                            <a class="mega-link" href="index.html#vc-message"><span class="mega-ico"><i class="fas fa-user-tie"></i></span><span class="mega-txt">Vice Chancellor’s Message<small>Leadership</small></span></a>
+                                            <a class="mega-link" href="index.html#news"><span class="mega-ico"><i class="fas fa-newspaper"></i></span><span class="mega-txt">AU News<small>Stories and achievements</small></span></a>
+                                            <a class="mega-link" href="index.html#research"><span class="mega-ico"><i class="fas fa-microscope"></i></span><span class="mega-txt">Research<small>Research for a Better World</small></span></a>
+                                            <a class="mega-link" href="index.html#linkages"><span class="mega-ico"><i class="fas fa-handshake-angle"></i></span><span class="mega-txt">Industrial Linkages<small>Partners and projects</small></span></a>
+                                            <a class="mega-link" href="index.html#alumni"><span class="mega-ico"><i class="fas fa-user-graduate"></i></span><span class="mega-txt">Alumni<small>Our graduates</small></span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <a href="index.html#research" class="mega-feature">
+                                            <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=800&q=70"
+                                                alt="" loading="lazy" onerror="this.style.display='none'">
+                                            <span class="mega-feature-body">
+                                                <span class="mega-feature-tag">Research</span>
+                                                <strong>Research for a Better World</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ===== PAGE HEADER ===== -->
+        <section class="ac-hero">
+            <div class="container">
+                <nav aria-label="Breadcrumb"><ol class="ac-crumb"><li><a href="index.html">Home</a></li><li><a href="index.html#management">Management</a></li><li aria-current="page">Academics Department</li></ol></nav>
+                <h1>Academics Department</h1>
+                <p>Fostering innovation through an enriching academic ecosystem</p>
+                <div class="ac-dir"><span class="ac-av"><img src="images/people/imran-saif.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">IS</b></span><span><strong>Air Vice Marshal (R) Imran Saif</strong><small>Director Academics</small></span></div>
+            </div>
+        </section>
+
+        <!-- ===== PAGE MENU ===== -->
+        <div class="ac-subnav" id="acSubnav">
+            <div class="container">
+                <nav class="ac-pills" aria-label="Academics Department sections">
+                    <a href="#home" class="ac-pill is-active" data-sec="home">Home</a>
+                    <a href="#overview" class="ac-pill" data-sec="overview">Overview</a>
+                    <a href="#programs" class="ac-pill" data-sec="programs">Academic Programs</a>
+                    <a href="#regulations" class="ac-pill" data-sec="regulations">Academic Regulations</a>
+                    <a href="#policies" class="ac-pill" data-sec="policies">Academic Policies</a>
+                    <a href="#migration" class="ac-pill" data-sec="migration">Migration Portal</a>
+                    <a href="#team" class="ac-pill" data-sec="team">Team</a>
+                    <a href="#contact" class="ac-pill" data-sec="contact">Contact Us</a>
+                    </nav>
+            </div>
+        </div>
+
+        <!-- ===== HOME: motto + introduction ===== -->
+        <section class="ac-sec" id="home">
+            <div class="container">
+                <div class="row g-4 g-xl-5 align-items-stretch">
+                    <div class="col-lg-5">
+                        <figure class="ac-motto reveal">
+                            <i class="fas fa-quote-left" aria-hidden="true"></i>
+                            <figcaption>Our Motto</figcaption>
+                            <blockquote>“Empowering minds through a dynamic educational ecosystem that ensures a pleasant and conducive learning and workplace environment for students and faculty by embracing a student-centric approach without compromising on the quality of education”.</blockquote>
+                        </figure>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="ac-intro reveal">
+                            <span class="ac-eyebrow">Home</span>
+                            <h2>Introduction</h2>
+                            <p>The Academics Department is Air University's academic hub. It coordinates and integrates various academic operations across the university, its Campuses, Constituent Units, and Affiliated Colleges, ultimately aiming to enhance the quality of education. Its core operations include curriculum development, instructional delivery, formulation of academic rules and regulations, and interpretation of academic policies in line with those of the university and regulatory bodies. The office is also responsible for the accreditation of programs by relevant councils and obtaining No Objection Certificates from HEC for starting new programs.</p>
+                            <p>In addition to its primary duties, this office provides academic support to other core operations of the university, such as exams, registration, admissions, automation, the quality enhancement cell, and graduate studies. The office facilitates the implementation of market-driven academic programs, focus on improving the skill set of graduates, contribute to the country's economic development, belong to emerging technological domains, and encourage innovation and creativity. Director Academics also oversees the AU Central Library.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== OVERVIEW: two tabs ===== -->
+        <section class="ac-sec ac-soft" id="overview">
+            <div class="container" data-tabs>
+                <div class="ac-head reveal"><span class="ac-eyebrow">Overview</span><h2>How the Department Works</h2></div>
+                <div class="ac-tabs" role="tablist" aria-label="Operations">
+                    <button type="button" class="ac-tab is-active" role="tab" data-tab="core" aria-selected="true">Core Operations <b>14</b></button>
+                    <button type="button" class="ac-tab" role="tab" data-tab="secondary" aria-selected="false">Secondary Operations <b>4</b></button>
+                </div>
+                <div class="ac-tabpanel is-on" data-panel="core" role="tabpanel">
+                    <div class="ac-bento ac-bento-core">
+                                <article class="ac-card ac-c1" data-tone="0">
+                                    <i class="fas fa-calendar-days ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">01</span>
+                                    <h3>Planning of Semesters</h3>
+                                </article>
+                                <article class="ac-card ac-c2" data-tone="1">
+                                    <i class="fas fa-chart-line ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">02</span>
+                                    <h3>Monitoring of Semester</h3>
+                                </article>
+                                <article class="ac-card ac-c3" data-tone="2">
+                                    <i class="fas fa-book-open ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">03</span>
+                                    <h3>Development and Revision of Academic Curricula</h3>
+                                </article>
+                                <article class="ac-card ac-c4" data-tone="3">
+                                    <i class="fas fa-sitemap ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">04</span>
+                                    <h3>Academic Control of Sub-Campuses</h3>
+                                </article>
+                                <article class="ac-card ac-c5" data-tone="4">
+                                    <i class="fas fa-building-columns ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">05</span>
+                                    <h3>Affiliated Colleges</h3>
+                                </article>
+                                <article class="ac-card ac-c6" data-tone="5">
+                                    <i class="fas fa-school ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">06</span>
+                                    <h3>Constituent Units</h3>
+                                </article>
+                                <article class="ac-card ac-c7" data-tone="6">
+                                    <i class="fas fa-right-left ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">07</span>
+                                    <h3>Migration and Transfer</h3>
+                                </article>
+                                <article class="ac-card ac-c8" data-tone="0">
+                                    <i class="fas fa-chalkboard-user ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">08</span>
+                                    <h3>Faculty Management</h3>
+                                </article>
+                                <article class="ac-card ac-c9" data-tone="1">
+                                    <i class="fas fa-book ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">09</span>
+                                    <h3>Library Management</h3>
+                                </article>
+                                <article class="ac-card ac-c10" data-tone="2">
+                                    <i class="fas fa-landmark ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">10</span>
+                                    <h3>Liaison with HEC for All New Programs</h3>
+                                </article>
+                                <article class="ac-card ac-c11" data-tone="3">
+                                    <i class="fas fa-user-graduate ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">11</span>
+                                    <h3>Handling Students’ Academic Issues</h3>
+                                </article>
+                                <article class="ac-card ac-c12" data-tone="4">
+                                    <i class="fas fa-file-circle-check ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">12</span>
+                                    <h3>Verification of Educational Documents</h3>
+                                </article>
+                                <article class="ac-card ac-c13" data-tone="5">
+                                    <i class="fas fa-people-roof ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">13</span>
+                                    <h3>Conduct of Academic Council Meetings</h3>
+                                </article>
+                                <article class="ac-card ac-c14" data-tone="6">
+                                    <i class="fas fa-certificate ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">14</span>
+                                    <h3>Accreditation of Academic Programs</h3>
+                                </article>
+                    </div>
+                </div>
+                <div class="ac-tabpanel" data-panel="secondary" role="tabpanel" hidden>
+                    <div class="ac-bento ac-bento-sec">
+                                <article class="ac-card ac-s1" data-tone="0">
+                                    <i class="fas fa-right-left ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">01</span>
+                                    <h3>Evaluation of Migration and Transfer Cases</h3>
+                                </article>
+                                <article class="ac-card ac-s2" data-tone="1">
+                                    <i class="fas fa-pen-to-square ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">02</span>
+                                    <h3>Evaluation of Mid-Semester and Final Semester Exams</h3>
+                                </article>
+                                <article class="ac-card ac-s3" data-tone="2">
+                                    <i class="fas fa-users-viewfinder ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">03</span>
+                                    <h3>Member of Various Selection Boards (Academic and Management Positions)</h3>
+                                </article>
+                                <article class="ac-card ac-s4" data-tone="3">
+                                    <i class="fas fa-handshake ac-ghost" aria-hidden="true"></i>
+                                    <img class="ac-img" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" onerror="this.remove()">
+                                    <span class="ac-no">04</span>
+                                    <h3>Affiliation of Institutes with Air University</h3>
+                                </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ACADEMIC PROGRAMS: three tabs ===== -->
+        <section class="ac-sec" id="programs">
+            <div class="container" data-tabs>
+                <div class="ac-head reveal"><span class="ac-eyebrow">Academic Programs</span><h2>Programmes Offered</h2></div>
+                <div class="ac-tabs" role="tablist" aria-label="Programme level">
+                    <button type="button" class="ac-tab is-active" role="tab" data-tab="bachelor" aria-selected="true">Bachelor Programs <b>28</b></button>
+                    <button type="button" class="ac-tab" role="tab" data-tab="master" aria-selected="false">Master Programs <b>31</b></button>
+                    <button type="button" class="ac-tab" role="tab" data-tab="phd" aria-selected="false">PhD Programs <b>16</b></button>
+                </div>
+                <div class="ac-tabpanel is-on" data-panel="bachelor" role="tabpanel">
+                                <div class="ac-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input type="search" data-filter="bachelor" placeholder="Search a programme" aria-label="Search programmes"><span class="ac-cnt" data-count="bachelor">28 programmes</span></div>
+                                <div class="ac-listhead"><span>#</span><span>Program Name</span></div>
+                                <ol class="ac-list" data-list="bachelor">
+<li class="ac-row" data-n="be mechatronics engineering"><span class="ac-rn">1</span><span class="ac-rt">BE Mechatronics Engineering</span></li>
+<li class="ac-row" data-n="be electrical engineering (electronics)"><span class="ac-rn">2</span><span class="ac-rt">BE Electrical Engineering (Electronics)</span></li>
+<li class="ac-row" data-n="be electrical engineering (telecom)"><span class="ac-rn">3</span><span class="ac-rt">BE Electrical Engineering (Telecom)</span></li>
+<li class="ac-row" data-n="be electrical engineering (power)"><span class="ac-rn">4</span><span class="ac-rt">BE Electrical Engineering (Power)</span></li>
+<li class="ac-row" data-n="be computer engineering"><span class="ac-rn">5</span><span class="ac-rt">BE Computer Engineering</span></li>
+<li class="ac-row" data-n="be biomedical engineering"><span class="ac-rn">6</span><span class="ac-rt">BE Biomedical Engineering</span></li>
+<li class="ac-row" data-n="be mechanical engineering"><span class="ac-rn">7</span><span class="ac-rt">BE Mechanical Engineering</span></li>
+<li class="ac-row" data-n="bs computer science"><span class="ac-rn">8</span><span class="ac-rt">BS Computer Science</span></li>
+<li class="ac-row" data-n="bs information security"><span class="ac-rn">9</span><span class="ac-rt">BS Information Security</span></li>
+<li class="ac-row" data-n="bs cyber security"><span class="ac-rn">10</span><span class="ac-rt">BS Cyber Security</span></li>
+<li class="ac-row" data-n="bs artificial intelligence"><span class="ac-rn">11</span><span class="ac-rt">BS Artificial Intelligence</span></li>
+<li class="ac-row" data-n="bs software engineering"><span class="ac-rn">12</span><span class="ac-rt">BS Software Engineering</span></li>
+<li class="ac-row" data-n="bs data science"><span class="ac-rn">13</span><span class="ac-rt">BS Data Science</span></li>
+<li class="ac-row" data-n="bs computers games development"><span class="ac-rn">14</span><span class="ac-rt">BS Computers Games Development</span></li>
+<li class="ac-row" data-n="ad computer science"><span class="ac-rn">15</span><span class="ac-rt">AD Computer Science</span></li>
+<li class="ac-row" data-n="bba"><span class="ac-rn">16</span><span class="ac-rt">BBA</span></li>
+<li class="ac-row" data-n="bs accounting and finance"><span class="ac-rn">17</span><span class="ac-rt">BS Accounting and Finance</span></li>
+<li class="ac-row" data-n="bs aviation management"><span class="ac-rn">18</span><span class="ac-rt">BS Aviation Management</span></li>
+<li class="ac-row" data-n="bs healthcare management"><span class="ac-rn">19</span><span class="ac-rt">BS Healthcare Management</span></li>
+<li class="ac-row" data-n="bs tourism and hospitality"><span class="ac-rn">20</span><span class="ac-rt">BS Tourism and Hospitality</span></li>
+<li class="ac-row" data-n="bs financial technologies"><span class="ac-rn">21</span><span class="ac-rt">BS Financial Technologies</span></li>
+<li class="ac-row" data-n="bs international relations"><span class="ac-rn">22</span><span class="ac-rt">BS International Relations</span></li>
+<li class="ac-row" data-n="bs strategic studies"><span class="ac-rn">23</span><span class="ac-rt">BS Strategic Studies</span></li>
+<li class="ac-row" data-n="bs physics"><span class="ac-rn">24</span><span class="ac-rt">BS Physics</span></li>
+<li class="ac-row" data-n="bs mathematics"><span class="ac-rn">25</span><span class="ac-rt">BS Mathematics</span></li>
+<li class="ac-row" data-n="bs english"><span class="ac-rn">26</span><span class="ac-rt">BS English</span></li>
+<li class="ac-row" data-n="bs psychology"><span class="ac-rn">27</span><span class="ac-rt">BS Psychology</span></li>
+<li class="ac-row" data-n="b.ed (education)"><span class="ac-rn">28</span><span class="ac-rt">B.Ed (Education)</span></li>
+                                </ol>
+                                <p class="ac-none" data-none="bachelor" hidden>No programme matches your search.</p>
+                </div>
+                <div class="ac-tabpanel" data-panel="master" role="tabpanel" hidden>
+                                <div class="ac-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input type="search" data-filter="master" placeholder="Search a programme" aria-label="Search programmes"><span class="ac-cnt" data-count="master">31 programmes</span></div>
+                                <div class="ac-listhead"><span>#</span><span>Program Name</span></div>
+                                <ol class="ac-list" data-list="master">
+<li class="ac-row" data-n="ms computer science"><span class="ac-rn">1</span><span class="ac-rt">MS Computer Science</span></li>
+<li class="ac-row" data-n="ms cyber security"><span class="ac-rn">2</span><span class="ac-rt">MS Cyber Security</span></li>
+<li class="ac-row" data-n="ms cryptology"><span class="ac-rn">3</span><span class="ac-rt">MS Cryptology</span></li>
+<li class="ac-row" data-n="ms digital forensics"><span class="ac-rn">4</span><span class="ac-rt">MS Digital Forensics</span></li>
+<li class="ac-row" data-n="ms system security"><span class="ac-rn">5</span><span class="ac-rt">MS System Security</span></li>
+<li class="ac-row" data-n="ms software engineering"><span class="ac-rn">6</span><span class="ac-rt">MS Software Engineering</span></li>
+<li class="ac-row" data-n="ms data science"><span class="ac-rn">7</span><span class="ac-rt">MS Data Science</span></li>
+<li class="ac-row" data-n="ms artificial intelligence"><span class="ac-rn">8</span><span class="ac-rt">MS Artificial Intelligence</span></li>
+<li class="ac-row" data-n="ms computers games development"><span class="ac-rn">9</span><span class="ac-rt">MS Computers Games Development</span></li>
+<li class="ac-row" data-n="ms information security"><span class="ac-rn">10</span><span class="ac-rt">MS Information Security</span></li>
+<li class="ac-row" data-n="ms aerospace engineering"><span class="ac-rn">11</span><span class="ac-rt">MS Aerospace Engineering</span></li>
+<li class="ac-row" data-n="ms avionics engineering"><span class="ac-rn">12</span><span class="ac-rt">MS Avionics Engineering</span></li>
+<li class="ac-row" data-n="ms biomedical engineering"><span class="ac-rn">13</span><span class="ac-rt">MS Biomedical Engineering</span></li>
+<li class="ac-row" data-n="ms mechatronics engineering"><span class="ac-rn">14</span><span class="ac-rt">MS Mechatronics Engineering</span></li>
+<li class="ac-row" data-n="ms electrical engineering"><span class="ac-rn">15</span><span class="ac-rt">MS Electrical Engineering</span></li>
+<li class="ac-row" data-n="ms mechanical engineering"><span class="ac-rn">16</span><span class="ac-rt">MS Mechanical Engineering</span></li>
+<li class="ac-row" data-n="mba"><span class="ac-rn">17</span><span class="ac-rt">MBA</span></li>
+<li class="ac-row" data-n="ms management sciences"><span class="ac-rn">18</span><span class="ac-rt">MS Management Sciences</span></li>
+<li class="ac-row" data-n="ms project management"><span class="ac-rn">19</span><span class="ac-rt">MS Project Management</span></li>
+<li class="ac-row" data-n="ms finance"><span class="ac-rn">20</span><span class="ac-rt">MS Finance</span></li>
+<li class="ac-row" data-n="ms business analytics"><span class="ac-rn">21</span><span class="ac-rt">MS Business Analytics</span></li>
+<li class="ac-row" data-n="ms operations and supply chain management"><span class="ac-rn">22</span><span class="ac-rt">MS Operations and Supply Chain Management</span></li>
+<li class="ac-row" data-n="ms applied physics"><span class="ac-rn">23</span><span class="ac-rt">MS Applied Physics</span></li>
+<li class="ac-row" data-n="ms mathematics"><span class="ac-rn">24</span><span class="ac-rt">MS Mathematics</span></li>
+<li class="ac-row" data-n="ms statistics and data analytical science"><span class="ac-rn">25</span><span class="ac-rt">MS Statistics and Data Analytical Science</span></li>
+<li class="ac-row" data-n="ms international relations and security studies"><span class="ac-rn">26</span><span class="ac-rt">MS International Relations and Security Studies</span></li>
+<li class="ac-row" data-n="ms strategic studies"><span class="ac-rn">27</span><span class="ac-rt">MS Strategic Studies</span></li>
+<li class="ac-row" data-n="ms clinical psychology"><span class="ac-rn">28</span><span class="ac-rt">MS Clinical Psychology</span></li>
+<li class="ac-row" data-n="mphil education"><span class="ac-rn">29</span><span class="ac-rt">MPhil Education</span></li>
+<li class="ac-row" data-n="mphil linguistics and literature"><span class="ac-rn">30</span><span class="ac-rt">MPhil Linguistics and Literature</span></li>
+<li class="ac-row" data-n="mphil linguistics"><span class="ac-rn">31</span><span class="ac-rt">MPhil Linguistics</span></li>
+                                </ol>
+                                <p class="ac-none" data-none="master" hidden>No programme matches your search.</p>
+                </div>
+                <div class="ac-tabpanel" data-panel="phd" role="tabpanel" hidden>
+                                <div class="ac-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input type="search" data-filter="phd" placeholder="Search a programme" aria-label="Search programmes"><span class="ac-cnt" data-count="phd">16 programmes</span></div>
+                                <div class="ac-listhead"><span>#</span><span>Program Name</span></div>
+                                <ol class="ac-list" data-list="phd">
+<li class="ac-row" data-n="phd avionics engineering"><span class="ac-rn">1</span><span class="ac-rt">PhD Avionics Engineering</span></li>
+<li class="ac-row" data-n="phd electrical engineering"><span class="ac-rn">2</span><span class="ac-rt">PhD Electrical Engineering</span></li>
+<li class="ac-row" data-n="phd project management"><span class="ac-rn">3</span><span class="ac-rt">PhD Project Management</span></li>
+<li class="ac-row" data-n="phd management"><span class="ac-rn">4</span><span class="ac-rt">PhD Management</span></li>
+<li class="ac-row" data-n="phd mechanical engineering"><span class="ac-rn">5</span><span class="ac-rt">PhD Mechanical Engineering</span></li>
+<li class="ac-row" data-n="phd aerospace engineering"><span class="ac-rn">6</span><span class="ac-rt">PhD Aerospace Engineering</span></li>
+<li class="ac-row" data-n="phd linguistics &amp; literature"><span class="ac-rn">7</span><span class="ac-rt">PhD Linguistics &amp; Literature</span></li>
+<li class="ac-row" data-n="phd mathematics"><span class="ac-rn">8</span><span class="ac-rt">PhD Mathematics</span></li>
+<li class="ac-row" data-n="phd physics"><span class="ac-rn">9</span><span class="ac-rt">PhD Physics</span></li>
+<li class="ac-row" data-n="phd mechatronics engineering"><span class="ac-rn">10</span><span class="ac-rt">PhD Mechatronics Engineering</span></li>
+<li class="ac-row" data-n="phd linguistics"><span class="ac-rn">11</span><span class="ac-rt">PhD Linguistics</span></li>
+<li class="ac-row" data-n="phd information security"><span class="ac-rn">12</span><span class="ac-rt">PhD Information Security</span></li>
+<li class="ac-row" data-n="phd computer science"><span class="ac-rn">13</span><span class="ac-rt">PhD Computer Science</span></li>
+<li class="ac-row" data-n="phd cyber security"><span class="ac-rn">14</span><span class="ac-rt">PhD Cyber Security</span></li>
+<li class="ac-row" data-n="phd artificial intelligence"><span class="ac-rn">15</span><span class="ac-rt">PhD Artificial Intelligence</span></li>
+<li class="ac-row" data-n="phd strategic studies"><span class="ac-rn">16</span><span class="ac-rt">PhD Strategic Studies</span></li>
+                                </ol>
+                                <p class="ac-none" data-none="phd" hidden>No programme matches your search.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="ac-sec ac-soon-sec" id="regulations">
+            <div class="container">
+                <div class="ac-soon"><i class="fas fa-gavel" aria-hidden="true"></i><div><span class="ac-eyebrow">Academics Department</span><h2>Academic Regulations</h2><p>The academic regulations will be published here.</p></div></div>
+                <!-- Add the Academic Regulations content here -->
+            </div>
+        </section>
+
+        <!-- ===== ACADEMIC POLICIES: bento + details ===== -->
+        <section class="ac-sec ac-soft" id="policies">
+            <div class="container">
+                <div class="ac-head reveal"><span class="ac-eyebrow">Academic Policies</span><h2>Academic Policies</h2><p>Guiding principles ensuring academic integrity and excellence at Air University.</p></div>
+                <div class="ac-pbento">
+                    <button type="button" class="ac-pol ac-p1" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="0" data-title="Policy on accreditation of programs campuses, constituent, and affiliated colleges" data-text="This SOP aims to ensure accreditation of all programs at AU and affiliated colleges is conducted according to accreditation bodies&#x27; requirements, with smooth planning and execution of accreditation visits and defined responsibilities for academic departments and management.">
+                        <span class="ac-pn">01</span>
+                        <i class="fas fa-certificate ac-pic" aria-hidden="true"></i>
+                        <h3>Policy on accreditation of programs campuses, constituent, and affiliated colleges</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p2" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="1" data-title="Policy on Migration and Transfer of Students" data-text="The policy allows students from other Pakistani or foreign universities or reputed Higher Education Institutions (HEIs) to migrate to Air University and transfer between different departments. The Vice Chancellor may approve these migrations or transfers based on recommendations from the Director Academics, Registrar, and departmental equivalence committee.">
+                        <span class="ac-pn">02</span>
+                        <i class="fas fa-right-left ac-pic" aria-hidden="true"></i>
+                        <h3>Policy on Migration and Transfer of Students</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p3" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="2" data-title="Policy for Conduct of Academic Council Meeting" data-text="The Academic Council, led by the Vice-Chancellor, is the statutory body of Air University responsible for establishing academic policies and maintaining the excellence of its programs. It serves as an advisory and implementing body for decisions related to examinations, course revision, syllabi, education quality, new programs, and course duration. The council also handles the process of convening meetings.">
+                        <span class="ac-pn">03</span>
+                        <i class="fas fa-people-roof ac-pic" aria-hidden="true"></i>
+                        <h3>Policy for Conduct of Academic Council Meeting</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p4" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="3" data-title="AU Policy on Curriculum Revision" data-text="Air University utilizes a systematic Continuous Quality Improvement (CQI) process to achieve academic excellence in the national and international Higher Education Community. This policy provides a robust system with guidelines and well-defined steps for developing and reviewing curricula offered by various faculties.">
+                        <span class="ac-pn">04</span>
+                        <i class="fas fa-arrows-rotate ac-pic" aria-hidden="true"></i>
+                        <h3>AU Policy on Curriculum Revision</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p5" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="4" data-title="AU Policy on Conduct of Afternoon/Weekend Classes" data-text="Air University offers afternoon and weekend programs in Business, Computing, and Social Sciences to cater to industry and corporate needs. These programs provide alternatives for students unable to attend morning sessions, ensuring equal academic quality. The policy streamlines afternoon and weekend program operations, maintaining consistent teaching standards across all schedules.">
+                        <span class="ac-pn">05</span>
+                        <i class="fas fa-moon ac-pic" aria-hidden="true"></i>
+                        <h3>AU Policy on Conduct of Afternoon/Weekend Classes</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p6" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="5" data-title="AU Faculty Workload Guidelines" data-text="Air University prioritizes hiring and retaining top faculty members through competitive salaries, teaching skills demonstrations, research publications, and applied research. The university aims to enhance public perception through continuous development of faculty and staff, ensuring a conducive work environment and fostering a positive society.">
+                        <span class="ac-pn">06</span>
+                        <i class="fas fa-scale-balanced ac-pic" aria-hidden="true"></i>
+                        <h3>AU Faculty Workload Guidelines</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p7" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="6" data-title="Policy for Best Student Award" data-text="The &quot;Best Student of the Year&quot; award at Air University fosters enthusiasm, competition, motivation, and participation among students. It instills pride in the institution, increases students&#x27; awareness of the importance of curricular activities, leadership, and communication skills in their academic careers, and enhances their credentials for future endeavors.">
+                        <span class="ac-pn">07</span>
+                        <i class="fas fa-trophy ac-pic" aria-hidden="true"></i>
+                        <h3>Policy for Best Student Award</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                    <button type="button" class="ac-pol ac-p8" data-bs-toggle="modal" data-bs-target="#policyModal" data-i="7" data-title="Air University Central Library (AUCL) Facilities Utilization and Disposal of Library Material Policy" data-text="This policy outlines the operations of the Air University Central Library, including loan terms, membership procedures, loan renewal, application procedures, loss of books, weeding of library materials, inter-library loans, and stocktaking.">
+                        <span class="ac-pn">08</span>
+                        <i class="fas fa-book-open-reader ac-pic" aria-hidden="true"></i>
+                        <h3>Air University Central Library (AUCL) Facilities Utilization and Disposal of Library Material Policy</h3>
+                        <span class="ac-more">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="ac-sec ac-soon-sec" id="migration">
+            <div class="container">
+                <div class="ac-soon"><i class="fas fa-right-left" aria-hidden="true"></i><div><span class="ac-eyebrow">Academics Department</span><h2>Migration Portal</h2><p>The migration portal will be linked here.</p></div></div>
+                <!-- Add the Migration Portal content here -->
+            </div>
+        </section>
+
+        <!-- ===== TEAM: bento grid (photos go in images/team/<name>.jpg) ===== -->
+        <section class="ac-sec" id="team">
+            <div class="container">
+                <div class="ac-head reveal"><span class="ac-eyebrow">Team</span><h2>Meet the Team</h2></div>
+                <div class="at-bento">
+                    <article class="at-card at-1" data-tone="0">
+                        <span class="at-ini" aria-hidden="true">IS</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Air Vice Marshal (R) Imran Saif" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Director Academics</span>
+                            <h3>Air Vice Marshal (R) Imran Saif</h3>
+                            <a href="mailto:dir.acad@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>dir.acad@au.edu.pk</a>
+                            <a href="tel:+92519153279"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 279</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-2" data-tone="1">
+                        <span class="at-ini" aria-hidden="true">MN</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Mr. Muhammad Naeem" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">PA to Director Academics</span>
+                            <h3>Mr. Muhammad Naeem</h3>
+                            <a href="mailto:pa.acad@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>pa.acad@au.edu.pk</a>
+                            <a href="tel:+92519153279"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 279</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-3" data-tone="2">
+                        <span class="at-ini" aria-hidden="true">SS</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Ms. Salma Sarfraz" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Deputy Director Academics</span>
+                            <h3>Ms. Salma Sarfraz</h3>
+                            <a href="mailto:dd.acad@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>dd.acad@au.edu.pk</a>
+                            <a href="tel:+92519153280"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 280</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-4" data-tone="3">
+                        <span class="at-ini" aria-hidden="true">RK</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Ms Rida Khan" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Research Associate</span>
+                            <h3>Ms Rida Khan</h3>
+                            <a href="mailto:rida.khan@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>rida.khan@au.edu.pk</a>
+                            <a href="tel:+92519153285"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 285</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-5" data-tone="0">
+                        <span class="at-ini" aria-hidden="true">MN</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Ms Maida Naveed" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Academics Officer</span>
+                            <h3>Ms Maida Naveed</h3>
+                            <a href="mailto:maida.naveed@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>maida.naveed@au.edu.pk</a>
+                            <a href="tel:+92519153284"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 284</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-6" data-tone="1">
+                        <span class="at-ini" aria-hidden="true">JK</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Mr. Jawad Ahmed Khan" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Academics Assistant</span>
+                            <h3>Mr. Jawad Ahmed Khan</h3>
+                            <a href="mailto:jawad.ahmed@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>jawad.ahmed@au.edu.pk</a>
+                            <a href="tel:+92519153286"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 286</a>
+                        </div>
+                    </article>
+                    <article class="at-card at-7" data-tone="2">
+                        <span class="at-ini" aria-hidden="true">AM</span>
+                        <img class="at-photo" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=1000&h=1000&q=75" alt="Mr. Ali Asghar Malik" loading="lazy" onerror="this.remove()">
+                        <div class="at-info">
+                            <span class="at-role">Academics Assistant</span>
+                            <h3>Mr. Ali Asghar Malik</h3>
+                            <a href="mailto:ali.asghar@au.edu.pk"><i class="fas fa-envelope" aria-hidden="true"></i>ali.asghar@au.edu.pk</a>
+                            <a href="tel:+92519153287"><i class="fas fa-phone" aria-hidden="true"></i>051 9153 287</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="ac-sec ac-soon-sec" id="contact">
+            <div class="container">
+                <div class="ac-soon"><i class="fas fa-envelope" aria-hidden="true"></i><div><span class="ac-eyebrow">Academics Department</span><h2>Contact Us</h2><p>Contact details for the Academics Department will be added here.</p></div></div>
+                <!-- Add the Contact Us content here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Policy details -->
+    <div class="modal fade ac-modal" id="policyModal" tabindex="-1" aria-labelledby="policyTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header"><span class="ac-eyebrow" id="policyNo">Policy</span><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                <div class="modal-body"><h2 id="policyTitle"></h2><p id="policyText"></p></div>
+                <div class="modal-footer"><button type="button" class="ac-nav" id="policyPrev"><i class="fas fa-arrow-left"></i> Previous</button><button type="button" class="ac-nav" id="policyNext">Next <i class="fas fa-arrow-right"></i></button></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="font-heading h4 text-white mb-2">Air <span class="text-au-gold fw-light">University</span></p>
+                    <p class="small mb-0">Advancing the frontier through research, education and service.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h2>Explore</h2>
+                    <ul class="list-unstyled small mb-0">
+                        <li><a href="index.html#welcome">About</a></li>
+                        <li><a href="index.html#news">News</a></li>
+                        <li><a href="index.html#campus-map">Campuses</a></li>
+                        <li><a href="index.html#research">Research</a></li>
+                        <li><a href="index.html#linkages">Industrial Linkages</a></li>
+                        <li><a href="index.html#alumni">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2>Admissions</h2>
+                    <ul class="list-unstyled small mb-0">
+                        <li><a href="#">Apply Now</a></li>
+                        <li><a href="#">Programs</a></li>
+                        <li><a href="#">Fee &amp; Scholarships</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h2>Connect</h2>
+                    <div class="social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-light opacity-25 my-4">
+            <p class="small text-center mb-0">&copy; 2026 Air University. All rights reserved.</p>
+        </div>
+    </footer>
+    <button class="to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/academics.js"></script>
+</body>
+
+</html>

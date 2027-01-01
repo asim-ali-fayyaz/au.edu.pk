@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Air University | Advancing the Frontier</title>
+    <meta name="description"
+        content="Air University: innovative research, transformative education and sustainable development across Pakistan.">
+    <meta name="theme-color" content="#201e6e">
+
+    <!-- Fonts (these were declared in your CSS but never loaded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.8 (latest stable) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Project styles -->
+    <link rel="stylesheet" href="style/main.css">
+    <!-- NEW YEAR greeting (temporary): remove this line, the two scripts near the end of the page, and js/newyear*.js + style/newyear.css -->
+    <link rel="stylesheet" href="style/newyear.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <!-- ===== TOP BAR: quick links (left) and notifications (right) ===== -->
+    <div class="au-topbar">
+        <div class="container d-flex align-items-center justify-content-between gap-3">
+            <nav class="au-topbar-links" aria-label="Quick links">
+                <!-- Replace # with the real portal, library and career links -->
+                <a href="#"><i class="fas fa-laptop" aria-hidden="true"></i>Online Portals</a>
+                <a href="#"><i class="fas fa-book-open" aria-hidden="true"></i>Library</a>
+                <a href="#"><i class="fas fa-briefcase" aria-hidden="true"></i>Career</a>
+            </nav>
+            <div class="au-topbar-right">
+                <button type="button" class="au-notify" data-bs-toggle="modal" data-bs-target="#studentLinksModal"><i class="fas fa-user-graduate" aria-hidden="true"></i>Student Quick Links</button>
+                <button type="button" class="au-notify" data-bs-toggle="modal" data-bs-target="#facultyLinksModal"><i class="fas fa-chalkboard-user" aria-hidden="true"></i>Faculty Quick Links</button>
+                <a href="calendar.html" class="au-cal-link"><i class="fas fa-calendar-days" aria-hidden="true"></i>Academic Calendar</a>
+                <button type="button" class="au-notify" data-bs-toggle="modal" data-bs-target="#announcementsModal"><i class="fas fa-bell" aria-hidden="true"></i>Notification<span class="au-notify-dot" aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </div>
+
+    <header class="navbar navbar-expand-lg navbar-dark navbar-au sticky-top py-3">
+        <div class="container">
+            <a href="#top" class="navbar-brand" aria-label="Air University home">
+                <img src="images/logo-golden.png" class="brand-logo" alt="Air University" width="300" height="246">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="collapse navbar-collapse justify-content-end" id="navbarNav" aria-label="Primary">
+                <ul class="navbar-nav align-items-lg-center gap-lg-2 gap-xl-4">
+
+                    <!-- ===== MEGA: ABOUT ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="#welcome" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">About</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">About us</span>
+                                        <p class="mega-text">Innovative research, transformative education and
+                                            sustainable development.</p>
+                                        <a href="#welcome" class="btn btn-au-gold">Learn More <i
+                                                class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Discover</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" href="#welcome"><span class="mega-ico"><i class="fas fa-building-columns"></i></span><span class="mega-txt">Overview<small>Welcome to Air University</small></span></a>
+                                            <a class="mega-link" href="#vc-message"><span class="mega-ico"><i class="fas fa-user-tie"></i></span><span class="mega-txt">Vice Chancellor’s Message<small>Leadership</small></span></a>
+                                            <a class="mega-link" href="#news"><span class="mega-ico"><i class="fas fa-newspaper"></i></span><span class="mega-txt">AU News<small>Stories and achievements</small></span></a>
+                                            <a class="mega-link" href="#research"><span class="mega-ico"><i class="fas fa-microscope"></i></span><span class="mega-txt">Research<small>Research for a Better World</small></span></a>
+                                            <a class="mega-link" href="#linkages"><span class="mega-ico"><i class="fas fa-handshake-angle"></i></span><span class="mega-txt">Industrial Linkages<small>Partners and projects</small></span></a>
+                                            <a class="mega-link" href="#alumni"><span class="mega-ico"><i class="fas fa-user-graduate"></i></span><span class="mega-txt">Alumni<small>Our graduates</small></span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <a href="#research" class="mega-feature">
+                                            <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=800&q=70"
+                                                alt="" loading="lazy" onerror="this.style.display='none'">
+                                            <span class="mega-feature-body">
+                                                <span class="mega-feature-tag">Research</span>
+                                                <strong>Research for a Better World</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="undergraduate.html">Admission</a></li>
+
+                    <!-- ===== MEGA: FACULTIES ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="#faculties" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Faculties</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">Academics</span>
+                                        <h3 class="mega-title">Faculties &amp; Programmes</h3>
+                                        <p class="mega-text">Quality education, innovative research and professional
+                                            development across multiple disciplines.</p>
+                                        <a href="academics.html" class="btn btn-au-gold">Academics Department <i class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Faculties</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/Engineering/faculty_engineering_about.aspx"><span class="mega-ico"><i class="fas fa-gears"></i></span><span class="mega-txt">Faculty of Engineering</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/SocialSciences/academics_faculty_social_sciences.aspx"><span class="mega-ico"><i class="fas fa-people-group"></i></span><span class="mega-txt">Faculty of Social Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/Basic_Applied_Sciences/faclty_applied_about.aspx"><span class="mega-ico"><i class="fas fa-flask"></i></span><span class="mega-txt">Basic and Applied Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://fazaiamedical.edu.pk/"><span class="mega-ico"><i class="fas fa-heart-pulse"></i></span><span class="mega-txt">Faculty of Health Sciences</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/IAA/iaa.aspx"><span class="mega-ico"><i class="fas fa-plane"></i></span><span class="mega-txt">Institute of Avionics and Aeronautics</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/DASSS/Departments/AerospaceSciences/dept_aerospace_about.aspx"><span class="mega-ico"><i class="fas fa-rocket"></i></span><span class="mega-txt">Aerospace and Strategic Studies</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/NCSA/NCSA_DEAN_Message.aspx"><span class="mega-ico"><i class="fas fa-shield-halved"></i></span><span class="mega-txt">National Cyber Security Academy</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/FCAI/FCAI_dean_msg.aspx"><span class="mega-ico"><i class="fas fa-microchip"></i></span><span class="mega-txt">Computing and Artificial Intelligence</span></a>
+                                            <a class="mega-link" target="_blank" rel="noopener" href="https://webdata.au.edu.pk/Pages/Faculties/AUSOM/Department/AUSOM/ausom_about.aspx"><span class="mega-ico"><i class="fas fa-briefcase"></i></span><span class="mega-txt">Air University School of Management</span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3">
+                                        <p class="mega-label">Programmes</p>
+                                        <div class="mega-links">
+                                            <a class="mega-link mega-stat" href="#programs"><span class="mega-ico"><i class="fas fa-graduation-cap"></i></span><span class="mega-txt">Undergraduate<small>10,500 enrolled</small></span></a>
+                                            <a class="mega-link mega-stat" href="#programs"><span class="mega-ico"><i class="fas fa-book-open"></i></span><span class="mega-txt">Master’s<small>1,219 enrolled</small></span></a>
+                                            <a class="mega-link mega-stat" href="#programs"><span class="mega-ico"><i class="fas fa-user-graduate"></i></span><span class="mega-txt">PhD<small>285 enrolled</small></span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <!-- ===== MEGA: MANAGEMENT ===== -->
+                    <li class="nav-item dropdown has-mega">
+                        <a class="nav-link dropdown-toggle" href="#management" role="button"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">Management</a>
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container">
+                                <div class="row g-4 g-xl-5">
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <span class="section-eyebrow">Management</span>
+                                        <h3 class="mega-title">Offices &amp; Administration</h3>
+                                        <p class="mega-text">The offices that support students, faculty and research
+                                            across Air University.</p>
+                                        <a href="#management" class="btn btn-au-gold">All Offices <i
+                                                class="fas fa-arrow-right ms-2"></i></a>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <p class="mega-label">Offices</p>
+                                        <div class="mega-links two-col">
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-graduation-cap"></i></span><span class="mega-txt">Graduate Studies</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-chart-line"></i></span><span class="mega-txt">Planning and Development</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-handshake"></i></span><span class="mega-txt">Placement Office</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-file-pen"></i></span><span class="mega-txt">Examination</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-coins"></i></span><span class="mega-txt">Finance</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-landmark"></i></span><span class="mega-txt">AU CGSS</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-award"></i></span><span class="mega-txt">QEC</span></a>
+                                            <a class="mega-link" href="oric.html"><span class="mega-ico"><i class="fas fa-lightbulb"></i></span><span class="mega-txt">ORIC</span></a>
+                                            <a class="mega-link" href="#management"><span class="mega-ico"><i class="fas fa-chalkboard-user"></i></span><span class="mega-txt">CPD</span></a>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 d-none d-lg-block">
+                                        <a href="#management" class="mega-feature">
+                                            <img src="https://images.unsplash.com/photo-1714974528737-3e6c7e4d11af?auto=format&fit=crop&w=800&q=70"
+                                                alt="" loading="lazy" onerror="this.style.display='none'">
+                                            <span class="mega-feature-body">
+                                                <span class="mega-feature-tag">Management</span>
+                                                <strong>Supporting Every Student</strong>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#alumni">Alumni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contactModal" data-bs-toggle="modal" data-bs-target="#contactModal" role="button">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ===== HERO VIDEO ===== -->
+        <section class="hero-video" id="top" aria-label="Introduction">
+            <video autoplay loop muted playsinline preload="auto" aria-hidden="true">
+                <source src="images/air2.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <h1 class="reveal">Advancing the <em>Frontier</em></h1>
+                <p class="reveal mt-3" style="--reveal-delay:150ms">Innovative research, transformative education and
+                    sustainable development.</p>
+                <div class="reveal mt-4 d-flex gap-3 justify-content-center flex-wrap" style="--reveal-delay:300ms">
+                    <a href="#" class="btn btn-au-gold btn-lg">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+                    <a href="#welcome" class="btn btn-outline-light btn-lg rounded-pill px-4">Explore</a>
+                </div>
+            </div>
+            <button class="video-toggle" type="button" aria-label="Pause background video" aria-pressed="false">
+                <i class="fas fa-pause" aria-hidden="true"></i>
+            </button>
+            <a href="#welcome" class="scroll-cue" aria-label="Scroll to content"><i class="fas fa-chevron-down"></i></a>
+        </section>
+
+        <!-- ===== WELCOME ===== -->
+        <section class="welcome-section" id="welcome">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-10">
+                        <span class="section-eyebrow reveal">About us</span>
+                        <h2 class="display-3 display-title mt-3 reveal">Welcome to Air University</h2>
+                        <p class="lead-lg mt-4 mb-4 reveal">Air University aspires to be recognized globally in
+                            innovative research, transformative education, and sustainable development. It aims to
+                            foster a culture of creativity, inclusivity, and collaboration, preparing graduates to
+                            become ethical leaders and change-makers in a rapidly evolving world.</p>
+                        <a href="#" class="btn btn-au btn-lg reveal">About Air University <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <div class="row mt-5">
+                    <div class="col-12 reveal reveal-zoom">
+                        <div id="heroCarousel" class="carousel slide carousel-au" data-bs-ride="carousel"
+                            aria-label="Campus gallery">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
+                                    class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="6000">
+                                    <img src="images/slider-01.webp" class="d-block w-100"
+                                        alt="Air University Islamabad campus">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="6000">
+                                    <img src="images/slider-02.webp" class="d-block w-100"
+                                        alt="Air University Multan campus">
+                                </div>
+                                <div class="carousel-item" data-bs-interval="6000">
+                                    <img src="images/slider-03.webp"
+                                        class="d-block w-100" alt="Air University Kharian campus">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </section>
+
+        <!-- VC message: full-screen pinned section. The next section slides over it; after half the screen is covered they scroll together. -->
+        <section class="vc-section" id="vc-message" aria-label="Message from the Vice Chancellor">
+            <div class="vc-stage">
+                <div class="vc-bg" aria-hidden="true">
+                    <span class="vc-ring vc-r1" data-vc-speed="-90"></span>
+                    <span class="vc-ring vc-r2" data-vc-speed="-160"></span>
+                    <span class="vc-word" data-vc-speed="-70">VC</span>
+                </div>
+                <div class="container position-relative">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6">
+                            <div class="vc-copy" data-vc-speed="-16">
+                                <span class="vc-chip"><i class="fas fa-quote-left" aria-hidden="true"></i> Message from the Vice Chancellor</span>
+                                <div class="vc-panels">
+                                    <div class="vc-panel is-on" data-panel="message">
+                                        <p class="vc-quote">“It is a privilege to lead an institution which has excelled in teaching, learning, and interdisciplinary research with a wide range of undergraduate, master, and Ph.D. programs in cutting-edge technologies…. <a href="#" class="vc-more">more</a></p>
+                                        <p class="vc-sign"><strong>Air Marshal (Retd) Abdul Moeed Khan, HI(M)</strong><span>Vice Chancellor, Air University</span></p>
+                                    </div>
+                                    <div class="vc-panel" data-panel="vision" aria-hidden="true">
+                                        <h3 class="vc-ptitle"><i class="fas fa-eye" aria-hidden="true"></i> University Vision</h3>
+                                        <p class="vc-ptext">Air University aspires to be recognized globally in innovative research, transformative education, and sustainable development. It aims to foster a culture of creativity, inclusivity, and collaboration, preparing graduates to become ethical leaders and change-makers in a rapidly evolving world.</p>
+                                    </div>
+                                    <div class="vc-panel" data-panel="mission" aria-hidden="true">
+                                        <h3 class="vc-ptitle"><i class="fas fa-bullseye" aria-hidden="true"></i> University Mission</h3>
+                                        <p class="vc-ptext">Air University’s mission is to deliver world-class education and research that addresses global challenges and drives societal progress. It nurtures intellectual growth, ethical values, and prepares graduates to excel professionally, become self-sustained entrepreneurs, and lead with integrity and compassion.</p>
+                                        <p class="vc-ptext">Through interdisciplinary research and collaboration with industry, government, and international partners, the university aims to contribute towards economic, technological, and social development while promoting diversity, equity, and inclusion.</p>
+                                    </div>
+                                </div>
+                                <div class="vc-pills" role="tablist" aria-label="Vice Chancellor message, vision and mission">
+                                    <button type="button" class="vc-pill" data-target="message" aria-pressed="true"><i class="fas fa-user-tie" aria-hidden="true"></i> VC Message</button>
+                                    <button type="button" class="vc-pill" data-target="vision" aria-pressed="false"><i class="fas fa-eye" aria-hidden="true"></i> University Vision</button>
+                                    <button type="button" class="vc-pill" data-target="mission" aria-pressed="false"><i class="fas fa-bullseye" aria-hidden="true"></i> University Mission</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <figure class="vc-photo" data-vc-speed="-44">
+                                <img src="images/VC.png" alt="Air Marshal (Retd) Abdul Moeed Khan, Vice Chancellor" loading="lazy" onerror="this.parentElement.classList.add('no-img'); this.remove()">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== NEWS ===== -->
+        <section class="split-section bg-au-soft" id="news">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <div class="sticky-col">
+                            <span class="section-eyebrow reveal">Latest</span>
+                            <h2 class="display-5 display-title mt-3 mb-3 reveal">AU News</h2>
+                            <p class="lead-lg mb-4 reveal">Explore the latest stories, achievements, and inspiring
+                                ideas from Air University, highlighting the people, research, and innovations shaping
+                                the future.</p>
+                            <a href="#" class="btn btn-au btn-lg reveal">AU Report <i
+                                    class="fas fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7">
+                        <div class="row g-4" data-reveal-group>
+                            <!-- Replace images/titles per story; one card repeated 4x here as a template -->
+                            <div class="col-md-6 reveal">
+                                <a href="#" class="card-link">
+                                    <article class="card card-au card-news">
+                                        <div class="card-media">
+                                            <img src="https://plus.unsplash.com/premium_photo-1661436558976-540ff4f4459f?q=80&w=872&auto=format&fit=crop"
+                                                alt="Students collaborating on campus" loading="lazy">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="section-eyebrow mb-2">News · Science &amp; Engineering</p>
+                                            <h3 class="h5 card-title">Where Heritage Meets High-Tech</h3>
+                                            <p class="text-muted-au">In the heart of Pakistan’s cultural capital, Air
+                                                University Lahore pairs centuries-old intellectual tradition with
+                                                cutting-edge engineering and business programs.</p>
+                                            <div class="card-footer-meta small text-muted-au">5 min read · July 7, 2026
+                                            </div>
+                                        </div>
+                                    </article>
+                                </a>
+                            </div>
+                            <div class="col-md-6 reveal">
+                                <a href="#" class="card-link">
+                                    <article class="card card-au card-news">
+                                        <div class="card-media">
+                                            <img src="https://plus.unsplash.com/premium_photo-1661306437817-8ab34be91e0c?q=80&w=1170&auto=format&fit=crop"
+                                                alt="Engineering lab session" loading="lazy">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="section-eyebrow mb-2">News · Science &amp; Engineering</p>
+                                            <h3 class="h5 card-title">Where Heritage Meets High-Tech</h3>
+                                            <p class="text-muted-au">In the heart of Pakistan’s cultural capital, Air
+                                                University Lahore pairs centuries-old intellectual tradition with
+                                                cutting-edge engineering and business programs.</p>
+                                            <div class="card-footer-meta small text-muted-au">5 min read · July 7, 2026
+                                            </div>
+                                        </div>
+                                    </article>
+                                </a>
+                            </div>
+                            <div class="col-md-6 reveal">
+                                <a href="#" class="card-link">
+                                    <article class="card card-au card-news">
+                                        <div class="card-media">
+                                            <img src="https://plus.unsplash.com/premium_photo-1684820878202-52781d8e0ea9?q=80&w=1171&auto=format&fit=crop"
+                                                alt="Graduates at convocation" loading="lazy">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="section-eyebrow mb-2">News · Science &amp; Engineering</p>
+                                            <h3 class="h5 card-title">Where Heritage Meets High-Tech</h3>
+                                            <p class="text-muted-au">In the heart of Pakistan’s cultural capital, Air
+                                                University Lahore pairs centuries-old intellectual tradition with
+                                                cutting-edge engineering and business programs.</p>
+                                            <div class="card-footer-meta small text-muted-au">5 min read · July 7, 2026
+                                            </div>
+                                        </div>
+                                    </article>
+                                </a>
+                            </div>
+                            <div class="col-md-6 reveal">
+                                <a href="#" class="card-link">
+                                    <article class="card card-au card-news">
+                                        <div class="card-media">
+                                            <img src="https://plus.unsplash.com/premium_photo-1770393605567-c3a5673a42ee?q=80&w=1170&auto=format&fit=crop"
+                                                alt="Research team at work" loading="lazy">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <p class="section-eyebrow mb-2">News · Science &amp; Engineering</p>
+                                            <h3 class="h5 card-title">Where Heritage Meets High-Tech</h3>
+                                            <p class="text-muted-au">In the heart of Pakistan’s cultural capital, Air
+                                                University Lahore pairs centuries-old intellectual tradition with
+                                                cutting-edge engineering and business programs.</p>
+                                            <div class="card-footer-meta small text-muted-au">5 min read · July 7, 2026
+                                            </div>
+                                        </div>
+                                    </article>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- Campus map: pinned full-width map; scrolling flies the map from campus to campus -->
+        <section class="cmap" id="campus-map" aria-label="Air University campuses on the map of Pakistan">
+            <div class="cmap-stage">
+                <canvas class="cmap-globe" aria-hidden="true"></canvas>
+                <div class="cmap-chip"><i class="fas fa-location-dot"></i> AU Campuses <span>Choose a campus below</span></div>
+                <article class="cmap-card" data-key="isb" data-lat="33.71" data-lng="73.03" data-ox="200" data-oy="-10" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/islamabad.png" alt="AU Main Islamabad Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Main Islamabad Campus</strong><small>Islamabad, Pakistan</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="h11" data-lat="33.66" data-lng="72.98" data-ox="-210" data-oy="85" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/islamabad.png" alt="AU H-11 Islamabad Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU H-11 Islamabad Campus</strong><small>Sector H-11, Islamabad</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="kam" data-lat="33.87" data-lng="72.4" data-ox="-260" data-oy="-5" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/multan.jpg" alt="AU Kamra Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Kamra Campus</strong><small>Kamra, Attock</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="mul" data-lat="30.16" data-lng="71.52" data-ox="-200" data-oy="25" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/multan.jpg" alt="AU Multan Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Multan Campus</strong><small>Multan, Punjab</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="kha" data-lat="32.82" data-lng="73.88" data-ox="260" data-oy="95" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/kharian_Campus.png" alt="AU Kharian Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Kharian Campus</strong><small>Kharian, Punjab</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="khi" data-lat="24.86" data-lng="67.01" data-ox="250" data-oy="-40" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/multan.jpg" alt="AU Karachi Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Karachi Campus</strong><small>Karachi, Sindh</small></span>
+                    </div>
+                </article>
+                <article class="cmap-card" data-key="bsh" data-lat="30.83" data-lng="72.1" data-ox="250" data-oy="145" tabindex="0">
+                    <div class="cmap-photo"><img src="https://www.au.edu.pk/assets/images/multan.jpg" alt="AU Bahu Shorkot Campus" loading="lazy" onerror="this.remove()"></div>
+                    <div class="cmap-info">
+                        <span class="cmap-logo"><img src="images/logo-golden.png" alt=""></span>
+                        <span class="cmap-id"><strong>AU Bahu Shorkot Campus</strong><small>Shorkot, Jhang</small></span>
+                    </div>
+                </article>
+                <div class="cmap-pills" role="tablist" aria-label="Campuses">
+                    <button type="button" class="cmap-pill is-active" data-i="-1">All Campuses</button>
+                    <button type="button" class="cmap-pill" data-i="0">AU Main Islamabad Campus</button>
+                    <button type="button" class="cmap-pill" data-i="1">AU H-11 Islamabad Campus</button>
+                    <button type="button" class="cmap-pill" data-i="2">AU Kamra Campus</button>
+                    <button type="button" class="cmap-pill" data-i="3">AU Multan Campus</button>
+                    <button type="button" class="cmap-pill" data-i="4">AU Kharian Campus</button>
+                    <button type="button" class="cmap-pill" data-i="5">AU Karachi Campus</button>
+                    <button type="button" class="cmap-pill" data-i="6">AU Bahu Shorkot Campus</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== FACULTIES ===== -->
+        <section class="split-section bg-au-soft" id="faculties">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow reveal">Academics</span>
+                        <h2 class="display-5 display-title mt-3 mb-3 reveal">AU Faculties</h2>
+                        <p class="lead-lg mb-4 reveal">Air University brings together diverse faculties offering
+                            quality education, innovative research, and professional development across multiple
+                            disciplines. Our academic programs empower students with the knowledge, skills, and
+                            critical thinking needed to excel in their chosen fields and contribute to society.</p>
+                        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener"
+                            class="btn btn-au btn-lg reveal">Explore All Faculties <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Bento grid: 4 columns x 4 rows, one colour per faculty; each tile links to the faculty page -->
+                <div class="faculty-grid mt-5" data-reveal-group>
+                    <a class="faculty-tile ft-cs reveal reveal-zoom" style="--rgb:12,12,20;--tone:#0c0c14" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/FCAI/FCAI_dean_msg.aspx">
+                        <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&fit=crop&w=1000&q=75"
+                            alt="Computer circuit board with a brain graphic" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">01</span>
+                        <ul class="faculty-depts" aria-label="Departments"><li><i class="fas fa-code" aria-hidden="true"></i>Computer Science</li><li><i class="fas fa-palette" aria-hidden="true"></i>Creative Technologies</li><li><i class="fas fa-gamepad" aria-hidden="true"></i>Computer Gaming Development</li></ul>
+                        <span class="faculty-name">Computing and Artificial Intelligence</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-eng reveal reveal-zoom" style="--rgb:194,65,12;--tone:#c2410c" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/Engineering/faculty_engineering_about.aspx">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=75"
+                            alt="Engineer measuring technical drawings with a caliper" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">02</span>
+                        <span class="faculty-name">Faculty of Engineering</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-cyber reveal reveal-zoom" style="--rgb:29,78,216;--tone:#1d4ed8" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/NCSA/NCSA_DEAN_Message.aspx">
+                        <img src="https://images.unsplash.com/photo-1614064548237-096f735f344f?auto=format&fit=crop&w=700&q=75"
+                            alt="Padlock on a laptop with light trails" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">03</span>
+                        <span class="faculty-name">National Cyber Security Academy (NCSA)</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-soc reveal reveal-zoom" style="--rgb:190,24,93;--tone:#be185d" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/SocialSciences/academics_faculty_social_sciences.aspx">
+                        <img src="https://images.unsplash.com/photo-1758270704787-615782711641?auto=format&fit=crop&w=700&q=75"
+                            alt="Students talking and studying in a lecture hall" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">04</span>
+                        <span class="faculty-name">Faculty of Social Sciences</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-bas reveal reveal-zoom" style="--rgb:14,116,144;--tone:#0e7490" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/Basic_Applied_Sciences/faclty_applied_about.aspx">
+                        <img src="https://images.unsplash.com/photo-1614935151651-0bea6508db6b?auto=format&fit=crop&w=700&q=75"
+                            alt="Scientist using a pipette with test tubes in a lab" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">05</span>
+                        <span class="faculty-name">Basic and Applied Sciences</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-aero reveal reveal-zoom" style="--rgb:109,40,217;--tone:#6d28d9" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/DASSS/Departments/AerospaceSciences/dept_aerospace_about.aspx">
+                        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=700&q=75"
+                            alt="Spacecraft taking off during daytime" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">06</span>
+                        <span class="faculty-name">Faculty of Aerospace and Strategic Studies</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-health reveal reveal-zoom" style="--rgb:4,120,87;--tone:#047857" target="_blank" rel="noopener"
+                        href="https://fazaiamedical.edu.pk/">
+                        <img src="https://images.unsplash.com/photo-1758691463203-cce9d415b2b5?auto=format&fit=crop&w=1000&q=75"
+                            alt="Two doctors reviewing a tablet together" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">07</span>
+                        <span class="faculty-name">Faculty of Health Sciences</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-iaa reveal reveal-zoom" style="--rgb:161,98,7;--tone:#a16207" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/IAA/iaa.aspx">
+                        <img src="https://images.unsplash.com/photo-1694698555485-209165020925?auto=format&fit=crop&w=1000&q=75"
+                            alt="Airplane cockpit with many controls" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">08</span>
+                        <span class="faculty-name">Institute of Avionics and Aeronautics</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                    <a class="faculty-tile ft-mgmt reveal reveal-zoom" style="--rgb:32,30,110;--tone:#201e6e" target="_blank" rel="noopener"
+                        href="https://webdata.au.edu.pk/Pages/Faculties/AUSOM/Department/AUSOM/ausom_about.aspx">
+                        <img src="https://images.unsplash.com/photo-1551135049-8a33b5883817?auto=format&fit=crop&w=1000&q=75"
+                            alt="Four colleagues reviewing papers on a table" loading="lazy" onerror="this.style.display='none'">
+                        <span class="faculty-num">09</span>
+                        <span class="faculty-name">Air University School of Management</span>
+                        <i class="fas fa-arrow-up-right-from-square faculty-go" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ACADEMIC PROGRAMMES ===== -->
+        <section class="programs-section" id="programs">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow reveal">Programmes</span>
+                        <h2 class="display-3 display-title mt-3 reveal">AU Academic Programs</h2>
+                        <p class="lead-lg mt-4 mb-4 reveal">Air University offers a diverse range of undergraduate and
+                            postgraduate programs designed to build knowledge, develop practical skills, and foster
+                            innovation. Our academic programs prepare students to meet industry demands, advance their
+                            careers, and make meaningful contributions to society.</p>
+                        <a href="#faculties" class="btn btn-au btn-lg reveal">Explore Programmes <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Large feature image -->
+                <div class="row mt-5 bridge-row">
+                    <div class="col-12 reveal reveal-zoom">
+                        <img src="https://images.unsplash.com/photo-1758270705031-ebd46917a454?auto=format&fit=crop&w=2000&q=75"
+                            class="programs-hero-img" alt="Teacher instructing students in a university classroom"
+                            loading="lazy" onerror="this.style.visibility='hidden'">
+                    </div>
+                </div>
+
+                <!-- Enrolment cards (numbers count up on scroll via js/animations.js) -->
+                <div class="row g-4 mt-4 pb-4" data-reveal-group>
+                    <div class="col-md-4 reveal">
+                        <article class="program-card">
+                            <div class="program-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                            <h3 class="program-title"><a href="undergraduate.html" class="program-link stretched-link">Undergraduate Programmes <i class="fas fa-arrow-right" aria-hidden="true"></i></a></h3>
+                            <div class="program-count" data-count="10500">10,500</div>
+                            <p class="program-label">Enrolled students</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <article class="program-card">
+                            <div class="program-icon"><i class="fas fa-book-open" aria-hidden="true"></i></div>
+                            <h3 class="program-title">Master’s Programmes</h3>
+                            <div class="program-count" data-count="1219">1,219</div>
+                            <p class="program-label">Enrolled students</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <article class="program-card">
+                            <div class="program-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></div>
+                            <h3 class="program-title">PhD Programmes</h3>
+                            <div class="program-count" data-count="285">285</div>
+                            <p class="program-label">Enrolled students</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESEARCH ===== -->
+        <section class="research-section" id="research">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow reveal">Research</span>
+                        <h2 class="display-3 display-title mt-3 reveal">Research for a Better World</h2>
+                        <p class="lead-lg mt-4 mb-4 reveal">Solving society’s pressing challenges requires
+                            state-of-the-art laboratories and smart people. It also takes a deep belief in the power of
+                            cross-disciplinary collaboration and the audacity to go in new directions.</p>
+                        <a href="#" class="btn btn-au btn-lg reveal">Research <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <div class="row mt-5 bridge-row">
+                    <div class="col-12 reveal reveal-zoom">
+                        <img src="https://anandice.ac.in/wp-content/uploads/2025/01/mechanical-and-electrical-engineers-collaborate-in-robotics.png"
+                            class="research-hero-img" alt="Mechanical and electrical engineers collaborating on robotics research" loading="lazy"
+                            referrerpolicy="no-referrer"
+                            onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://plus.unsplash.com/premium_photo-1661306437817-8ab34be91e0c?q=80&w=1170&auto=format&fit=crop';}else{this.style.display='none';}">
+                    </div>
+                </div>
+
+                <!-- Stats: replace placeholder figures/labels with real, verified data -->
+                <div class="stats-band">
+                    <div class="row g-3" data-reveal-group>
+                        <div class="col-6 col-lg-3 reveal">
+                            <div class="stat-card">
+                                <div class="stat-number" data-count="100" data-prefix="Rs." data-suffix="B">Rs.100B</div>
+                                <p class="stat-label">Private investment in companies that grew out of funded Air University research</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3 reveal">
+                            <div class="stat-card">
+                                <div class="stat-number" data-count="250" data-suffix="+">250+</div>
+                                <p class="stat-label">Placeholder: research publications per year</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3 reveal">
+                            <div class="stat-card">
+                                <div class="stat-number" data-count="40" data-suffix="+">40+</div>
+                                <p class="stat-label">Placeholder: active research labs</p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3 reveal">
+                            <div class="stat-card">
+                                <div class="stat-number" data-count="15" data-suffix="K">15K</div>
+                                <p class="stat-label">Placeholder: students across all campuses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Research bento: journals, centres, projects and labs (links are placeholders) -->
+                <div class="rs-wrap">
+                    <div class="rs-bento" data-reveal-group>
+                        <a class="rs-tile rs-a rs-b1 reveal" href="#">
+                            <span class="rs-num">01</span>
+                            <span class="rs-ico"><i class="fas fa-book-open" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Journal</span>
+                            <h3 class="rs-title">Air University Journal of Graduate Research</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-b rs-lg reveal" href="#">
+                            <span class="rs-num">02</span>
+                            <span class="rs-ico"><i class="fas fa-language" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Journal</span>
+                            <h3 class="rs-title">Corporum: Journal of Corpus Linguistics (CRC)</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-c rs-g1 reveal" href="#">
+                            <span class="rs-num">03</span>
+                            <span class="rs-ico"><i class="fas fa-feather-pointed" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Journal</span>
+                            <h3 class="rs-title">Erevna Journal of Linguistics And Literature (Erevna)</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-d rs-b2 reveal" href="#">
+                            <span class="rs-num">04</span>
+                            <span class="rs-ico"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Journal</span>
+                            <h3 class="rs-title">Journal of Business &amp; Economics (JBE)</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-f rs-lb reveal" href="#">
+                            <span class="rs-num">05</span>
+                            <span class="rs-ico"><i class="fas fa-microscope" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Research</span>
+                            <h3 class="rs-title">ICRTSDA</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-g rs-g2 reveal" href="#">
+                            <span class="rs-num">06</span>
+                            <span class="rs-ico"><i class="fas fa-road" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Centre of Excellence</span>
+                            <h3 class="rs-title">Center of Excellence For CPEC</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-h rs-b2 rs-photo-tile reveal" href="#">
+                            <img class="rs-photo" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1000&q=75" alt="" loading="lazy" onerror="this.remove()">
+                            <span class="rs-num">07</span>
+                            <span class="rs-ico"><i class="fas fa-shield-halved" aria-hidden="true"></i></span>
+                            <span class="rs-cat">National Centre</span>
+                            <h3 class="rs-title">National Center For Cyber Security (NCCS)</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-i rs-b1 rs-photo-tile reveal" href="#">
+                            <img class="rs-photo" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=75" alt="" loading="lazy" onerror="this.remove()">
+                            <span class="rs-num">08</span>
+                            <span class="rs-ico"><i class="fas fa-flask" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Facilities</span>
+                            <h3 class="rs-title">Research Labs</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="rs-tile rs-e rs-g1 rs-photo-tile reveal" href="#">
+                            <img class="rs-photo" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1000&q=75" alt="" loading="lazy" onerror="this.remove()">
+                            <span class="rs-num">09</span>
+                            <span class="rs-ico"><i class="fas fa-earth-europe" aria-hidden="true"></i></span>
+                            <span class="rs-cat">Erasmus+</span>
+                            <h3 class="rs-title">Erasmus + ReCyP:HER</h3>
+                            <span class="rs-go" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ATHLETICS ===== -->
+        <section class="athletics-section" id="athletics">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow reveal">Campus Life &amp; Athletics</span>
+                        <h2 class="display-3 display-title mt-3 reveal">Excellence Beyond Academics</h2>
+                        <p class="lead-lg mt-4 mb-4 reveal">Life at Air University goes well beyond the classroom. Student
+                            societies, cultural nights, festivals and shared spaces build friendships and leadership,
+                            while our sports teams promote teamwork and a competitive spirit and represent the
+                            university with pride at inter-university and national competitions.</p>
+                        <a href="#" class="btn btn-au btn-lg reveal">Explore Campus Life &amp; Athletics <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Large feature image -->
+                <div class="row mt-5">
+                    <div class="col-12 reveal reveal-zoom">
+                        <img src="images/Campuscourtyar.png"
+                            class="athletics-hero-img" alt="Air University campus courtyard"
+                            loading="lazy" onerror="this.style.display='none'">
+                    </div>
+                </div>
+
+                <!-- Bento grid (Air University photos; official site and Mindtrip) -->
+                <div class="bento-grid mt-5 pb-5" data-reveal-group>
+                    <figure class="bento-item bento-lg reveal reveal-zoom">
+                        <img src="images/acm.jfif"
+                            alt="ACM student society at Air University" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://au.edu.pk/assets/images/socities%20and%20clubs/1.jpg';}else{this.style.display='none';}">
+                        <figcaption>ACM Society</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/CampusLife2.jpg"
+                            alt="Students studying together on the Air University campus" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1485400031595-976c74cf4e25?auto=format&fit=crop&w=700&q=75';}else{this.style.display='none';}">
+                        <figcaption>Group study on campus</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/campuslife6.jpg"
+                            alt="A mentor lecture at Air University" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=75';}else{this.style.display='none';}">
+                        <figcaption>Mentor lecture</figcaption>
+                    </figure>
+                    <figure class="bento-item bento-wide reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/CampusLife4.jpg"
+                            alt="Art and culture activity at Air University" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1200&q=75';}else{this.style.display='none';}">
+                        <figcaption>Art &amp; culture</figcaption>
+                    </figure>
+                    <figure class="bento-item bento-tall reveal reveal-zoom">
+                        <img src="images/basketball.png"
+                            alt="Air University basketball team" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://au.edu.pk/assets/images/socities%20and%20clubs/2.jpg';}else{this.style.display='none';}">
+                        <figcaption>Basketball</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="images/football.png"
+                            alt="Air University football team" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://au.edu.pk/assets/images/socities%20and%20clubs/3.jpg';}else{this.style.display='none';}">
+                        <figcaption>Football</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/AUH11Campus_1.jpg"
+                            alt="Air University H-11 Campus, Islamabad" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1521055170349-25f955971658?auto=format&fit=crop&w=700&q=75';}else{this.style.display='none';}">
+                        <figcaption>H-11 Campus</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="https://d3fphkxyf5o5bm.cloudfront.net/image-resize/format=webp,w=960/QwRY54Li1HMwD7oNfpwq00aTx7nogA5vsvxrAjx5Ts"
+                            alt="Air University, Islamabad" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=75';}else{this.style.display='none';}">
+                        <figcaption>Air University, Islamabad</figcaption>
+                    </figure>
+                    <figure class="bento-item bento-wide reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/socities%20and%20clubs/4.jpg"
+                            alt="Air University student society members together" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1538352886333-5233ad94cb8b?auto=format&fit=crop&w=1200&q=75';}else{this.style.display='none';}">
+                        <figcaption>Team spirit</figcaption>
+                    </figure>
+                    <figure class="bento-item reveal reveal-zoom">
+                        <img src="images/teamspirit.jfif"
+                            alt="Air University students at a campus event" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://au.edu.pk/assets/images/socities%20and%20clubs/5.jpg';}else{this.style.display='none';}">
+                        <figcaption>Events &amp; activities</figcaption>
+                    </figure>
+                    <figure class="bento-item bento-banner reveal reveal-zoom">
+                        <img src="https://au.edu.pk/assets/images/Campuses/1.jpg"
+                            alt="Air University Islamabad campus" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://images.unsplash.com/photo-1475116730596-402cbd4ff6c1?auto=format&fit=crop&w=1800&q=75';}else{this.style.display='none';}">
+                        <figcaption>Representing Air University with pride</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== MANAGEMENT ===== -->
+        <section class="management-section" id="management">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow on-dark reveal">Management</span>
+                        <h2 class="display-3 display-title on-dark mt-3 reveal">Offices &amp; Administration</h2>
+                        <p class="lead-lg on-dark mt-4 mb-4 reveal">Behind every classroom, laboratory and graduation is a
+                            team that keeps Air University running. Our management offices support students,
+                            faculty and researchers with academic services, planning, finance, quality assurance and
+                            career development.</p>
+                        <a href="#faculties" class="btn btn-au-gold btn-lg reveal">Explore Academics <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Large feature image -->
+                <div class="row mt-5 bridge-row">
+                    <div class="col-12 reveal reveal-zoom">
+                        <img src="https://images.unsplash.com/photo-1714974528737-3e6c7e4d11af?auto=format&fit=crop&w=2000&q=75"
+                            class="management-hero-img" alt="Colleagues meeting around a table"
+                            loading="lazy" onerror="this.style.visibility='hidden'">
+                    </div>
+                </div>
+
+                <!-- Office cards: replace descriptions with approved wording, add links when you have URLs -->
+                <div class="adm-bento mt-4 mb-5" data-reveal-group>
+                    <article class="adm-card adm-plan adm-t5 reveal">
+                        
+                        <h3 class="adm-title">Planning and Development</h3>
+                        <p class="adm-text">Strategic planning and the growth of campuses and facilities.</p>
+                    </article>
+                    <article class="adm-card adm-place adm-t1 reveal">
+                        
+                        <h3 class="adm-title">Placement Office</h3>
+                        <p class="adm-text">Career services and connections between students and employers.</p>
+                    </article>
+                    <article class="adm-card adm-acad adm-t2 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/imran-saif.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">IS</b></span><span class="adm-who"><strong>Air Vice Marshal (R) Imran Saif</strong><small>Director Academics</small></span></div>
+                        <h3 class="adm-title"><a href="academics.html" class="adm-link stretched-link">Academics</a></h3>
+                        <p class="adm-text">Academic programmes, faculties and teaching standards.</p>
+                    </article>
+                    <article class="adm-card adm-gs adm-t2 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/rana-iqtidar-shakoor.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">RS</b></span><span class="adm-who"><strong>Dr. Rana Iqtidar Shakoor</strong><small>Professor · Dean Graduate Studies</small></span></div>
+                        <h3 class="adm-title">Graduate Studies</h3>
+                        <p class="adm-text">Master’s and PhD programmes, and support for postgraduate students.</p>
+                    </article>
+                    <article class="adm-card adm-oric adm-t2 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/fawad-zahir.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">FZ</b></span><span class="adm-who"><strong>Air Cdre Fawad Zahir</strong><small>Director ORIC</small></span></div>
+                        <h3 class="adm-title"><a href="oric.html" class="adm-link stretched-link">ORIC</a></h3>
+                        <p class="adm-text">Office of Research, Innovation and Commercialization.</p>
+                    </article>
+                    <article class="adm-card adm-cgss adm-t3 reveal">
+                        
+                        <h3 class="adm-title">AU CGSS</h3>
+                        <p class="adm-text">Air University Centre for Sustainability Goals and Growth.</p>
+                    </article>
+                    <article class="adm-card adm-ico adm-t1 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/umair-ahmad.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">UA</b></span><span class="adm-who"><strong>Mr. Umair Ahmad</strong><small>Addl. Director</small></span></div>
+                        <h3 class="adm-title">ICO</h3>
+                        <p class="adm-text">International Cooperation Office.</p>
+                    </article>
+                    <article class="adm-card adm-exam adm-t5 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/omar-ameen-qazi.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">OQ</b></span><span class="adm-who"><strong>Air Cdre (R) Omar Ameen Qazi</strong><small>Director Examination</small></span></div>
+                        <h3 class="adm-title">Examination</h3>
+                        <p class="adm-text">Examinations, results and academic records.</p>
+                    </article>
+                    <article class="adm-card adm-fin adm-t2 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/imtiaz-haris-hanfi.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">IH</b></span><span class="adm-who"><strong>Imtiaz Haris Hanfi</strong><small>Director Finance</small></span></div>
+                        <h3 class="adm-title">Finance</h3>
+                        <p class="adm-text">Fees, payments and the university’s financial services.</p>
+                    </article>
+                    <article class="adm-card adm-cpd adm-t1 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/zaheer-mirza.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">ZM</b></span><span class="adm-who"><strong>Air Cdre (R) Zaheer Mirza</strong><small>Director CPD</small></span></div>
+                        <h3 class="adm-title">CPD</h3>
+                        <p class="adm-text">Centre for Professional Development.</p>
+                    </article>
+                    <article class="adm-card adm-qec adm-t5 reveal">
+                        <div class="adm-head"><span class="adm-av"><img src="images/people/salman-hassan-khan.jpg" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">SK</b></span><span class="adm-who"><strong>Dr. Salman Hassan Khan</strong><small>Director QEC</small></span></div>
+                        <h3 class="adm-title">QEC</h3>
+                        <p class="adm-text">Quality Enhancement Cell: quality assurance and academic standards.</p>
+                    </article>
+                    <div class="adm-orb" aria-hidden="true"><img src="images/logo-golden.png" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             INDUSTRIAL LINKAGES
+             SAMPLE CONTENT: the figures below are examples; replace with verified numbers.
+             ===================================================================== -->
+        <section class="linkages-section" id="linkages">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow on-dark reveal">Industry</span>
+                        <h2 class="display-3 display-title on-dark mt-3 reveal">Industrial Linkages</h2>
+                        <p class="lead-lg on-dark mt-4 mb-4 reveal">Air University works hand in hand with industry:
+                            shaping curricula with employers, placing students in internships, and turning research into
+                            solutions that businesses can use.</p>
+                        <a href="#" class="btn btn-au-gold btn-lg mb-5 reveal">Partner with us <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <!-- Large feature image: straddles the navy header band and the white content below -->
+                <div class="row bridge-row">
+                    <div class="col-12 reveal reveal-zoom">
+                        <div class="linkage-photo">
+                            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=75"
+                                alt="Team collaborating around laptops" loading="lazy" onerror="this.remove()">
+                            <span class="linkage-tag"><i class="fas fa-handshake-angle" aria-hidden="true"></i> Campus to career</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bento: one card holds all four key figures (counters); the others show how we work with industry -->
+                <div class="linkage-bento mt-4 mb-2" data-reveal-group>
+                    <div class="lb-tile lb-stats reveal" role="group" aria-label="Industrial linkages in numbers">
+                        <div class="lb-fig"><strong data-count="20">20</strong><span>Industry partners on the CS advisory board</span></div>
+                        <div class="lb-fig"><strong data-count="50" data-suffix="+">50+</strong><span>MoUs with companies and institutions</span></div>
+                        <div class="lb-fig"><strong data-count="300" data-suffix="+">300+</strong><span>Student internships every year</span></div>
+                        <div class="lb-fig"><strong data-count="40" data-suffix="+">40+</strong><span>Industry-sponsored final-year projects</span></div>
+                    </div>
+                    <article class="lb-tile lb-card lb-c1 reveal"><span class="linkage-ico"><i class="fas fa-briefcase" aria-hidden="true"></i></span>
+                        <h4>Internships &amp; placements</h4><p>Structured internships and hiring drives connect students to employers before graduation.</p></article>
+                    <article class="lb-tile lb-card lb-c2 reveal"><span class="linkage-ico"><i class="fas fa-diagram-project" aria-hidden="true"></i></span>
+                        <h4>Industry-sponsored projects</h4><p>Final-year projects built around real problems posed by partner companies.</p></article>
+                    <article class="lb-tile lb-card lb-c3 reveal"><span class="linkage-ico"><i class="fas fa-flask-vial" aria-hidden="true"></i></span>
+                        <h4>Joint research &amp; R&amp;D</h4><p>Faculty and industry teams working together on applied research and prototypes.</p></article>
+                    <article class="lb-tile lb-card lb-c4 reveal"><span class="linkage-ico"><i class="fas fa-people-roof" aria-hidden="true"></i></span>
+                        <h4>Industrial advisory boards</h4><p>Employers review our programmes and help keep curricula current with the market.</p></article>
+                    <article class="lb-tile lb-card lb-c5 reveal"><span class="linkage-ico"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></span>
+                        <h4>Guest lectures &amp; workshops</h4><p>Practitioners bring current tools, standards and career insight into the classroom.</p></article>
+                    <article class="lb-tile lb-card lb-c6 reveal"><span class="linkage-ico"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+                        <h4>Innovation &amp; commercialization</h4><p>ORIC supports start-ups, technology transfer and industry-facing consultancy.</p></article>
+                </div>
+
+                <h3 class="linkage-h text-center reveal">Our partners</h3>
+                <!-- Logos load from public favicon services; a gold monogram appears if none loads.
+                     To use official logos, replace each img src with your own file. -->
+                <div class="logo-marquee reveal" aria-label="Industry partners">
+                    <ul class="marquee-track"><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="PS" src="https://www.google.com/s2/favicons?domain=pseb.org.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/pseb.org.pk.ico"><span>PSEB</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="S&amp;P" src="https://www.google.com/s2/favicons?domain=spglobal.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/spglobal.com.ico"><span>S&amp;P Global</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="P@" src="https://www.google.com/s2/favicons?domain=pasha.org.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/pasha.org.pk.ico"><span>P@SHA</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="DS" src="https://www.google.com/s2/favicons?domain=devsinc.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/devsinc.com.ico"><span>Devsinc</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="NY" src="https://www.google.com/s2/favicons?domain=nayatel.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/nayatel.com.ico"><span>Nayatel</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="MB" src="https://www.google.com/s2/favicons?domain=jazz.com.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/jazz.com.pk.ico"><span>Mobilink (Jazz)</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="PIA" src="https://www.google.com/s2/favicons?domain=piac.com.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/piac.com.pk.ico"><span>PIA</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="SP" src="https://www.google.com/s2/favicons?domain=speridian.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/speridian.com.ico"><span>Speridian</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="VS" src="https://www.google.com/s2/favicons?domain=vizteck.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/vizteck.com.ico"><span>Vizteck Solutions</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="AL" src="https://www.google.com/s2/favicons?domain=algoryte.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/algoryte.com.ico"><span>Algoryte</span></li></ul>
+                    <ul class="marquee-track" aria-hidden="true"><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="PS" src="https://www.google.com/s2/favicons?domain=pseb.org.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/pseb.org.pk.ico"><span>PSEB</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="S&amp;P" src="https://www.google.com/s2/favicons?domain=spglobal.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/spglobal.com.ico"><span>S&amp;P Global</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="P@" src="https://www.google.com/s2/favicons?domain=pasha.org.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/pasha.org.pk.ico"><span>P@SHA</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="DS" src="https://www.google.com/s2/favicons?domain=devsinc.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/devsinc.com.ico"><span>Devsinc</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="NY" src="https://www.google.com/s2/favicons?domain=nayatel.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/nayatel.com.ico"><span>Nayatel</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="MB" src="https://www.google.com/s2/favicons?domain=jazz.com.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/jazz.com.pk.ico"><span>Mobilink (Jazz)</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="PIA" src="https://www.google.com/s2/favicons?domain=piac.com.pk&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/piac.com.pk.ico"><span>PIA</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="SP" src="https://www.google.com/s2/favicons?domain=speridian.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/speridian.com.ico"><span>Speridian</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="VS" src="https://www.google.com/s2/favicons?domain=vizteck.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/vizteck.com.ico"><span>Vizteck Solutions</span></li><li class="partner-pill"><img class="partner-logo" alt="" loading="lazy" data-initials="AL" src="https://www.google.com/s2/favicons?domain=algoryte.com&amp;sz=128" data-fallback="https://icons.duckduckgo.com/ip3/algoryte.com.ico"><span>Algoryte</span></li></ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             ALUMNI
+             SAMPLE CONTENT: names, photos, roles and quotes are placeholders; replace with real alumni.
+             ===================================================================== -->
+        <section class="alumni-section" id="alumni">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-9">
+                        <span class="section-eyebrow reveal">Alumni</span>
+                        <h2 class="display-3 display-title mt-3 reveal">Alumni of Air University</h2>
+                        <p class="lead-lg mt-4 mb-4 reveal">Our graduates lead in technology, engineering, aviation,
+                            business, research and public service, in Pakistan and around the world.</p>
+                        <a href="#" class="btn btn-au btn-lg mb-5 reveal">Join the Alumni Network <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+
+                <!-- SAMPLE CONTENT: replace names, photos and messages with real student feedback. -->
+                <div class="fb-grid mt-4 mb-5" data-reveal-group>
+                    <article class="fb-card reveal">
+                        <figure class="fb-photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=700&h=900&q=75" alt="Ahmed Khan" loading="lazy" onerror="this.remove()"><b aria-hidden="true">AK</b></figure>
+                        <div class="fb-text"><i class="fas fa-quote-left fb-mark" aria-hidden="true"></i>
+                        <blockquote>Air University gave me the technical foundation, the confidence and the network to build my career. I am proud to be an alumnus.</blockquote>
+                        <footer><strong>Ahmed Khan</strong><small>BSCS · Class of 2016 · Senior Engineer</small></footer></div>
+                    </article>
+                    <article class="fb-card reveal">
+                        <figure class="fb-photo"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=faces&w=700&h=900&q=75" alt="Sana Malik" loading="lazy" onerror="this.remove()"><b aria-hidden="true">SM</b></figure>
+                        <div class="fb-text"><i class="fas fa-quote-left fb-mark" aria-hidden="true"></i>
+                        <blockquote>The faculty pushed us to think beyond textbooks. Labs, projects and society work prepared me for the industry from day one.</blockquote>
+                        <footer><strong>Sana Malik</strong><small>BS Electrical Engineering · Class of 2019</small></footer></div>
+                    </article>
+                    <article class="fb-card reveal">
+                        <figure class="fb-photo"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&crop=faces&w=700&h=900&q=75" alt="Hamza Raza" loading="lazy" onerror="this.remove()"><b aria-hidden="true">HR</b></figure>
+                        <div class="fb-text"><i class="fas fa-quote-left fb-mark" aria-hidden="true"></i>
+                        <blockquote>Campus life here is vibrant. I found mentors, friends and the internship that launched my career.</blockquote>
+                        <footer><strong>Hamza Raza</strong><small>BBA · Class of 2021 · Business Analyst</small></footer></div>
+                    </article>
+                    <article class="fb-card reveal">
+                        <figure class="fb-photo"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&crop=faces&w=700&h=900&q=75" alt="Nimra Aslam" loading="lazy" onerror="this.remove()"><b aria-hidden="true">NA</b></figure>
+                        <div class="fb-text">
+                            <i class="fas fa-quote-left fb-mark" aria-hidden="true"></i>
+                            <blockquote>My research mentors at Air University treated us like colleagues. That trust shaped how I work today.</blockquote>
+                            <footer><strong>Nimra Aslam</strong><small>MS Computer Science · Class of 2022 · Research Associate</small></footer>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="alumni-h text-center reveal">Alumni Chapters</h3>
+                <p class="text-center text-muted-au reveal">Our graduates, grouped by the country where they live and work.</p>
+                <!-- SAMPLE CONTENT: counts, cities and faces are placeholders; replace with real chapters and alumni. -->
+                <div class="chapter-map mt-4 reveal">
+                    <div class="cm-stage">
+                        <img class="cm-world" src="images/world-dots.svg" alt="Dotted world map with Air University alumni chapters highlighted" width="1800" height="680" loading="lazy">
+                        <svg class="cm-lines" viewBox="0 0 1800 680" preserveAspectRatio="none" aria-hidden="true"><line x1="1278" y1="129" x2="1248" y2="250" stroke="#c5a93c" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="1260" y1="374" x2="1170" y2="280" stroke="#16a394" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="1026" y1="374" x2="1120" y2="280" stroke="#0e7490" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="774" y1="75" x2="890" y2="130" stroke="#4aa6f2" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="1035" y1="68" x2="953" y2="145" stroke="#6a5bd6" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="198" y1="292" x2="410" y2="205" stroke="#2a6fcf" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="180" y1="82" x2="400" y2="110" stroke="#d94f4f" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><line x1="1422" y1="598" x2="1570" y2="525" stroke="#201e6e" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><circle cx="1248" cy="250" r="6" fill="#c5a93c" stroke="#fff" stroke-width="2.5"/><circle cx="1170" cy="280" r="6" fill="#16a394" stroke="#fff" stroke-width="2.5"/><circle cx="1120" cy="280" r="6" fill="#0e7490" stroke="#fff" stroke-width="2.5"/><circle cx="890" cy="130" r="6" fill="#4aa6f2" stroke="#fff" stroke-width="2.5"/><circle cx="953" cy="145" r="6" fill="#6a5bd6" stroke="#fff" stroke-width="2.5"/><circle cx="410" cy="205" r="6" fill="#2a6fcf" stroke="#fff" stroke-width="2.5"/><circle cx="400" cy="110" r="6" fill="#d94f4f" stroke="#fff" stroke-width="2.5"/><circle cx="1570" cy="525" r="6" fill="#201e6e" stroke="#fff" stroke-width="2.5"/><line x1="1548" y1="102" x2="1420" y2="225" stroke="#e0922f" stroke-width="1.6" stroke-dasharray="1 6" stroke-linecap="round"/><circle cx="1420" cy="225" r="6" fill="#e0922f" stroke="#fff" stroke-width="2.5"/></svg>
+                        <div class="cm-pin" style="--x:71%;--y:19%;--c:#c5a93c" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">AK</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">SM</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">HR</b></span></div>
+                            <div class="cm-who"><strong>Pakistan</strong><small>18K+ alumni</small></div>
+                            <span class="cm-tip">Islamabad · Lahore · Karachi</span>
+                        </div>
+                        <div class="cm-pin" style="--x:70%;--y:55%;--c:#16a394" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">BS</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">MA</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">ZH</b></span></div>
+                            <div class="cm-who"><strong>United Arab Emirates</strong><small>1.2K+ alumni</small></div>
+                            <span class="cm-tip">Dubai · Abu Dhabi</span>
+                        </div>
+                        <div class="cm-pin" style="--x:57%;--y:55%;--c:#0e7490" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1595211877493-41a4e5f236b3?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">OQ</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">RK</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">LA</b></span></div>
+                            <div class="cm-who"><strong>Saudi Arabia</strong><small>900+ alumni</small></div>
+                            <span class="cm-tip">Riyadh · Jeddah</span>
+                        </div>
+                        <div class="cm-pin" style="--x:43%;--y:11%;--c:#4aa6f2" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1627161683077-e34782c24d81?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">TS</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">AK</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">SM</b></span></div>
+                            <div class="cm-who"><strong>United Kingdom</strong><small>1.1K+ alumni</small></div>
+                            <span class="cm-tip">London · Manchester · Birmingham</span>
+                        </div>
+                        <div class="cm-pin" style="--x:57.5%;--y:10%;--c:#6a5bd6" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1595211877493-41a4e5f236b3?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">OQ</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">RK</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">LA</b></span></div>
+                            <div class="cm-who"><strong>Germany</strong><small>350+ alumni</small></div>
+                            <span class="cm-tip">Berlin · Munich</span>
+                        </div>
+                        <div class="cm-pin" style="--x:11%;--y:43%;--c:#2a6fcf" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">NA</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">UZ</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">FT</b></span></div>
+                            <div class="cm-who"><strong>United States</strong><small>800+ alumni</small></div>
+                            <span class="cm-tip">California · Texas</span>
+                        </div>
+                        <div class="cm-pin" style="--x:10%;--y:12%;--c:#d94f4f" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">BS</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">MA</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">ZH</b></span></div>
+                            <div class="cm-who"><strong>Canada</strong><small>500+ alumni</small></div>
+                            <span class="cm-tip">Toronto · Vancouver</span>
+                        </div>
+                        <div class="cm-pin" style="--x:79%;--y:88%;--c:#201e6e" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1627161683077-e34782c24d81?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">TS</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">AK</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">SM</b></span></div>
+                            <div class="cm-who"><strong>Australia</strong><small>300+ alumni</small></div>
+                            <span class="cm-tip">Sydney · Melbourne</span>
+                        </div>
+                        <div class="cm-pin" style="--x:86%;--y:15%;--c:#e0922f" tabindex="0">
+                            <div class="cm-faces" aria-hidden="true"><span class="cm-av"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">LW</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">ZH</b></span><span class="cm-av"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&crop=faces&w=160&h=160&q=75" alt="" loading="lazy" onerror="this.remove()"><b aria-hidden="true">MC</b></span></div>
+                            <div class="cm-who"><strong>China</strong><small>250+ alumni</small></div>
+                            <span class="cm-tip">Beijing · Shanghai · Shenzhen</span>
+                        </div>
+                    </div>
+                    <ul class="cm-legend" aria-label="Alumni by country"><li style="--c:#c5a93c"><i></i><span>Pakistan</span><b>18K+</b></li><li style="--c:#16a394"><i></i><span>United Arab Emirates</span><b>1.2K+</b></li><li style="--c:#0e7490"><i></i><span>Saudi Arabia</span><b>900+</b></li><li style="--c:#4aa6f2"><i></i><span>United Kingdom</span><b>1.1K+</b></li><li style="--c:#6a5bd6"><i></i><span>Germany</span><b>350+</b></li><li style="--c:#2a6fcf"><i></i><span>United States</span><b>800+</b></li><li style="--c:#d94f4f"><i></i><span>Canada</span><b>500+</b></li><li style="--c:#201e6e"><i></i><span>Australia</span><b>300+</b></li><li style="--c:#e0922f"><i></i><span>China</span><b>250+</b></li></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <p class="font-heading h4 text-white mb-2">Air <span class="text-au-gold fw-light">University</span></p>
+                    <p class="small mb-0">Advancing the frontier through research, education and service.</p>
+                </div>
+                <div class="col-6 col-md-2">
+                    <h2>Explore</h2>
+                    <ul class="list-unstyled small mb-0">
+                        <li><a href="#welcome">About</a></li>
+                        <li><a href="#news">News</a></li>
+                        <li><a href="#campus-map">Campuses</a></li>
+                        <li><a href="#research">Research</a></li>
+                        <li><a href="#linkages">Industrial Linkages</a></li>
+                        <li><a href="#alumni">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h2>Admissions</h2>
+                    <ul class="list-unstyled small mb-0">
+                        <li><a href="#">Apply Now</a></li>
+                        <li><a href="#">Programs</a></li>
+                        <li><a href="#">Fee &amp; Scholarships</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h2>Connect</h2>
+                    <div class="social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-light opacity-25 my-4">
+            <p class="small text-center mb-0">&copy; 2026 Air University. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Bootstrap 5.3.8 bundle (single version) -->
+
+    <!-- ===== CONTACT US ===== -->
+    <!-- Student Quick Links: links marked href="#" are placeholders. Replace them with the real policy / portal URLs. -->
+    <div class="modal fade contact-modal ql-modal" id="studentLinksModal" tabindex="-1" aria-labelledby="studentLinksModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable modal-fullscreen-md-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="studentLinksModalTitle"><i class="fas fa-user-graduate" aria-hidden="true"></i>Student Quick Links</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ql-tools">
+                        <p class="ql-intro">Admissions, examinations, policies and services for students, all in one place.</p>
+                        <label class="ql-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><span class="visually-hidden">Search links</span><input type="search" placeholder="Search policies and links" autocomplete="off" data-ql-search></label>
+                    </div>
+                    <div class="ql-grid">
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-user-graduate" aria-hidden="true"></i></span>Admissions</h3>
+                            <ul>
+                                <li><a href="undergraduate.html"><span>Admissions portal</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="undergraduate.html"><span>Fee structure</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="undergraduate.html"><span>Scholarships &amp; financial aid</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="undergraduate.html"><span>Transfer students</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="academics.html#migration"><span>Migration application</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Admission policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-pen-to-square" aria-hidden="true"></i></span>Examinations</h3>
+                            <ul>
+                                <li><a href="#"><span>Examination policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Date sheets</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Results &amp; gazette</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Re-checking &amp; appeals</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Attendance policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="calendar.html"><span>Academic calendar</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-scale-balanced" aria-hidden="true"></i></span>Academic policies</h3>
+                            <ul>
+                                <li><a href="academics.html#regulations"><span>Academic regulations</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="academics.html#policies"><span>Academic policies</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="academics.html#programs"><span>Programs offered</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Plagiarism policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Student code of conduct</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></span>Student services</h3>
+                            <ul>
+                                <li><a href="#"><span>Online portals</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Library</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Career &amp; placement</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Hostel &amp; transport</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Student affairs</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Sports &amp; societies</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-flask" aria-hidden="true"></i></span>Research &amp; graduate studies</h3>
+                            <ul>
+                                <li><a href="#"><span>Graduate studies</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="oric.html#policies"><span>ORIC policies</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="oric.html#funding"><span>Research funding</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Thesis guidelines</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-circle-question" aria-hidden="true"></i></span>Help &amp; support</h3>
+                            <ul>
+                                <li><a href="#contactModal" data-ql-open="#contactModal"><span>Contact us</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#announcementsModal" data-ql-open="#announcementsModal"><span>Notifications</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Complaints &amp; grievances</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Frequently asked questions</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                    </div>
+                    <p class="ql-empty" hidden>No links match your search.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Faculty Quick Links: links marked href="#" are placeholders. Replace them with the real policy / portal URLs. -->
+    <div class="modal fade contact-modal ql-modal" id="facultyLinksModal" tabindex="-1" aria-labelledby="facultyLinksModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable modal-fullscreen-md-down">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="facultyLinksModalTitle"><i class="fas fa-chalkboard-user" aria-hidden="true"></i>Faculty Quick Links</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="ql-tools">
+                        <p class="ql-intro">Policies, research documents and services for Air University faculty, all in one place.</p>
+                        <label class="ql-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><span class="visually-hidden">Search links</span><input type="search" placeholder="Search policies and links" autocomplete="off" data-ql-search></label>
+                    </div>
+                    <div class="ql-grid">
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-book-open-reader" aria-hidden="true"></i></span>Academics &amp; policies</h3>
+                            <ul>
+                                <li><a href="academics.html#regulations"><span>Academic regulations</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="academics.html#policies"><span>Academic policies</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="calendar.html"><span>Academic calendar</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Faculty handbook</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Promotion &amp; tenure policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-flask-vial" aria-hidden="true"></i></span>Research &amp; ORIC</h3>
+                            <ul>
+                                <li><a href="oric.html"><span>ORIC home</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="https://webdata.au.edu.pk/Pages/ORIC/Oric_Doc/R&amp;D_Policy.pdf" target="_blank" rel="noopener"><span>R&amp;D policy</span><i class="fas fa-file-pdf" aria-hidden="true"></i></a></li>
+                                <li><a href="https://webdata.au.edu.pk/Pages/ORIC/Oric_Doc/AU_MOU_POLICY.pdf" target="_blank" rel="noopener"><span>MoU policy</span><i class="fas fa-file-pdf" aria-hidden="true"></i></a></li>
+                                <li><a href="https://webdata.au.edu.pk/Pages/ORIC/Oric_Doc/AU_IPRs_Policy.pdf" target="_blank" rel="noopener"><span>IPR policy</span><i class="fas fa-file-pdf" aria-hidden="true"></i></a></li>
+                                <li><a href="https://webdata.au.edu.pk/Pages/ORIC/Oric_Doc/Policy_for_payment_of_incentive_for_publication.pdf" target="_blank" rel="noopener"><span>Publication incentive policy</span><i class="fas fa-file-pdf" aria-hidden="true"></i></a></li>
+                                <li><a href="oric.html#funding"><span>Research funding</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-pen-to-square" aria-hidden="true"></i></span>Examinations</h3>
+                            <ul>
+                                <li><a href="#"><span>Examination policy</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Paper-setting guidelines</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Result submission</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Date sheets</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></span>Faculty services</h3>
+                            <ul>
+                                <li><a href="#"><span>Faculty portal</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>HR &amp; payroll</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Leave application</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Library</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Teaching evaluation</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-medal" aria-hidden="true"></i></span>Quality &amp; development</h3>
+                            <ul>
+                                <li><a href="#"><span>Quality Enhancement Cell (QEC)</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Professional development (CPD)</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Workshops &amp; training</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#"><span>Career opportunities</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                        <section class="ql-cat">
+                            <h3><span class="contact-ico"><i class="fas fa-circle-question" aria-hidden="true"></i></span>Help &amp; support</h3>
+                            <ul>
+                                <li><a href="#contactModal" data-ql-open="#contactModal"><span>Contact us</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="#announcementsModal" data-ql-open="#announcementsModal"><span>Notifications</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                                <li><a href="academics.html#team"><span>Faculty offices &amp; directors</span><i class="fas fa-chevron-right" aria-hidden="true"></i></a></li>
+                            </ul>
+                        </section>
+                    </div>
+                    <p class="ql-empty" hidden>No links match your search.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade contact-modal" id="contactModal" tabindex="-1" aria-labelledby="contactTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="contactTitle"><i class="fas fa-headset" aria-hidden="true"></i> Contact Us</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="contact-uan">
+                        <span class="contact-ico"><i class="fas fa-phone-volume" aria-hidden="true"></i></span>
+                        <div><span class="contact-label">UAN</span><a href="tel:+9251111247864">051-111-247-864</a> <span class="contact-alt">(051-111-AIR-UNI)</span></div>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-card"><span class="contact-ico"><i class="fas fa-fax" aria-hidden="true"></i></span><div><span class="contact-label">Fax#</span><p>051-9260158</p></div></div>
+                        <div class="contact-card"><span class="contact-ico"><i class="fas fa-location-dot" aria-hidden="true"></i></span><div><span class="contact-label">Address</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Air+University+E-9+Islamabad" target="_blank" rel="noopener">E-9 Islamabad</a></div></div>
+                        <div class="contact-card"><span class="contact-ico"><i class="fas fa-envelope" aria-hidden="true"></i></span><div><span class="contact-label">Email</span><a href="mailto:verification@au.edu.pk">verification@au.edu.pk</a></div></div>
+                        <div class="contact-card"><span class="contact-ico"><i class="fas fa-phone" aria-hidden="true"></i></span><div><span class="contact-label">Phone Number</span><a href="tel:+92519262557">051-9262557-9</a></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== ANNOUNCEMENTS: opens on first visit, closes only by clicking a close button ===== -->
+    <div class="modal fade ann-modal" id="announcementsModal" tabindex="-1" aria-labelledby="annTitle" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable ann-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title" id="annTitle"><i class="fas fa-bullhorn" aria-hidden="true"></i> Announcements <span class="ann-new ann-new--lg">New</span></h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close announcements"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Replace # with the real notice links -->
+                    <div class="ann-bento">
+                        <a class="ann-tile ann-a" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Admissions</span>
+                            <h3 class="ann-title">Admissions Open Spring-2027</h3>
+                            <p class="ann-desc">Applications are now open for the Spring-2027 intake.</p>
+                            <span class="ann-go">Apply now &rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-b" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Admissions · Nursing</span>
+                            <h3 class="ann-title">Admissions Open: BS Nursing Migration Seats</h3>
+                            <p class="ann-desc">Semester 3 (05 seats) and Semester 5 (08 seats) at Fazaia College of Nursing. Visit fcna.edu.pk or call 051-9153860. Last date: 31 December 2026. No extension: late applications not accepted.</p>
+                            <span class="ann-go">View details &rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-c" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Admissions</span>
+                            <h3 class="ann-title">Overall List: Overseas Dual National Category, Session 2026-27</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-d" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Admissions</span>
+                            <h3 class="ann-title">Merit List for Admission in MBBS Programme, Session 2026-27</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-e" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Admissions</span>
+                            <h3 class="ann-title">AU Migration Portal Spring 2027</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-f" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Examinations</span>
+                            <h3 class="ann-title">Final-Semester Datesheet: Examination Fall 2026</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-g" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Examinations</span>
+                            <h3 class="ann-title">Mid-Semester Examination Results: Fall 2026</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-h" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Examinations</span>
+                            <h3 class="ann-title">Date Sheet MBBS Annual Examinations 2026, Prof. 1 to 4</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-i" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Examinations</span>
+                            <h3 class="ann-title">Date Sheet MBBS Annual Examinations 2026, Prof. 5</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-j" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Quality</span>
+                            <h3 class="ann-title">AU QEC Feedback: End Semester Fall 2026</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-k" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Student services</span>
+                            <h3 class="ann-title">Fee Bill Fall Semester 2026</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                        <a class="ann-tile ann-l" href="#">
+                            <span class="ann-new">New</span>
+                            <span class="ann-cat">Academics</span>
+                            <h3 class="ann-title">Academics Calendar 2026-27</h3>
+                            
+                            <span class="ann-go">&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-au" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Animations -->
+    <script src="js/pakistan-data.js"></script>
+    <script src="js/animations.js"></script>
+    <!-- NEW YEAR greeting (temporary): shows only on 1 Jan 2027. Preview any day with ?newyear=1 -->
+    <script src="js/newyear-fireworks.js"></script>
+    <script src="js/newyear.js"></script>
+</body>
+
+</html>
